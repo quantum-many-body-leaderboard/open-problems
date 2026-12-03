@@ -1136,7 +1136,7 @@ The verifier can measure 778 of them today.
 | square cell, N = 21, rs = 40, polarized | best variational | **-0.024434(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 21, rs = 5, polarized | best variational | **-0.1451(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 21, rs = 75, polarized | best variational | **-0.013457(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 26, rs = 1, unpolarized | best variational | **-0.1850(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
+| square cell, N = 26, rs = 1, unpolarized | best variational | **-0.1921(3)** | VMC (SJB) [10.1103/PhysRevB.53.7376](https://doi.org/10.1103/PhysRevB.53.7376) |  |
 |  | best projected | -0.1961(1) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 26, rs = 10, unpolarized | best variational | **-0.08433(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 26, rs = 20, unpolarized | best variational | **-0.04587(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
@@ -1152,7 +1152,7 @@ The verifier can measure 778 of them today.
 | square cell, N = 42, rs = 1, unpolarized | best variational | **-0.2225(3)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 |  | best projected | -0.2309(2) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 42, rs = 10, unpolarized | best variational | **-0.08450(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 42, rs = 20, unpolarized | best variational | **-0.04588(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
+| square cell, N = 42, rs = 20, unpolarized | best variational | **-0.045895(5)** | VMC (SJ) [10.1103/PhysRevB.48.12037](https://doi.org/10.1103/PhysRevB.48.12037) |  |
 | square cell, N = 42, rs = 30, unpolarized | best variational | **-0.031675(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 42, rs = 5, unpolarized | best variational | **-0.14800(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 42, rs = 50, unpolarized | best variational | **-0.019654(3)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
@@ -1168,15 +1168,15 @@ The verifier can measure 778 of them today.
 |  | best projected | -0.14291(5) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 57, rs = 75, polarized | best variational | **-0.0134275(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 |  | best projected | -0.013473(2) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 58, rs = 1, unpolarized | best variational | **-0.1953(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
+| square cell, N = 58, rs = 1, unpolarized | best variational | **-0.2015(3)** | VMC (SJB) [10.1103/PhysRevB.48.12037](https://doi.org/10.1103/PhysRevB.48.12037) |  |
 |  | best projected | -0.2046(3) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 58, rs = 10, unpolarized | best variational | **-0.08426(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
+| square cell, N = 58, rs = 10, unpolarized | best variational | **-0.08500(1)** | VMC (SJB) [10.1103/PhysRevB.48.12037](https://doi.org/10.1103/PhysRevB.48.12037) |  |
 |  | best projected | -0.08552(4) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 58, rs = 20, unpolarized | best variational | **-0.04582(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
+| square cell, N = 58, rs = 20, unpolarized | best variational | **-0.04612(1)** | VMC (SJB) [10.1103/PhysRevB.48.12037](https://doi.org/10.1103/PhysRevB.48.12037) |  |
 |  | best projected | -0.04636(1) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 58, rs = 30, unpolarized | best variational | **-0.031655(3)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 |  | best projected | -0.031967(3) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 58, rs = 5, unpolarized | best variational | **-0.1470(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
+| square cell, N = 58, rs = 5, unpolarized | best variational | **-0.14880(5)** | VMC (SJB) [10.1103/PhysRevB.48.12037](https://doi.org/10.1103/PhysRevB.48.12037) |  |
 |  | best projected | -0.14990(5) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 58, rs = 50, unpolarized | best variational | **-0.019651(3)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 |  | best projected | -0.019763(3) | FN-GFMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
@@ -1200,7 +1200,7 @@ The verifier can measure 778 of them today.
 | square cell, N = 113, rs = 40, polarized | best variational | **-0.024356(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 113, rs = 5, polarized | best variational | **-0.14215(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 113, rs = 75, polarized | best variational | **-0.0134245(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 114, rs = 1, unpolarized | best variational | **-0.1983(4)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
+| square cell, N = 114, rs = 1, unpolarized | best variational | **-0.1983(2)** | VMC (SJ) [10.1103/PhysRevB.48.12037](https://doi.org/10.1103/PhysRevB.48.12037) |  |
 | square cell, N = 114, rs = 10, unpolarized | best variational | **-0.08423(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 114, rs = 20, unpolarized | best variational | **-0.045825(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 114, rs = 30, unpolarized | best variational | **-0.031647(4)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
