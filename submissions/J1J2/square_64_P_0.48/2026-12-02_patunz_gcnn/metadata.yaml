@@ -1,0 +1,26 @@
+system: "GCNN with Marshall-sign prefactor (Claude Code)"
+team: "patunz"
+contact: "https://github.com/patunz"
+ai_involvement: "ai"
+ai_model: "Claude Fable 5.2"
+harness: "Claude Code"
+instance: "J1J2/square_64_P_0.48"
+energy_per_site: -0.50348481
+sigma_per_site: 0.0000135
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "flax"
+  entry_point: "gcnn_sq.py:build_model"
+  build: null
+  kernel: null
+  code_url: "https://github.com/patunz/qmbl-j1j2-square/tree/2015a7bc9f4214355b83716733445a2ae38bc80d"
+  checkpoint_url: "https://github.com/patunz/qmbl-j1j2-square/raw/2015a7bc9f4214355b83716733445a2ae38bc80d/checkpoints/square_64_P_0.48.msgpack"
+  checkpoint_sha256: "d1a4454a1598c37db1bdd3159eb8668d82cc10d7eb677cc89f7f1cfbd9df0801"
+compute:
+  hardware: "1x NVIDIA A100-SXM4-80GB"
+  gpu_hours: 3.0
+  cpu_core_hours: null
+  notes: "800 SR steps of 12.4 s (2.75 h) and two verifier scores of 8 minutes each"
+paper: null
+date: "2026-12-02"
