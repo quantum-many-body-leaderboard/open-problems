@@ -151,14 +151,15 @@ The verifier can measure 778 of them today.
 | square 10x10, J2 = 0.1 | best variational | **-0.631365** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.608385 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.2 | best variational | **-0.592982** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-|  | best projected | -0.569349 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.59039(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 10x10, J2 = 0.3 | best variational | **-0.556912** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.533178 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.4 | best variational | **-0.524361** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-|  | best projected | -0.502659 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.51901(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 |  | best extrapolated | -0.5253 &#9675; | DMRG [Gong et al. (2013)](https://doi.org/10.48550/arxiv.1311.5962) |  |
 | square 10x10, J2 = 0.44 | best variational | **-0.51273** &#9675; | VMC (CNN) [Li et al. (2022)](https://doi.org/10.1109/tpds.2022.3145163) |  |
 | square 10x10, J2 = 0.45 | best variational | **-0.51001(1)** | VMC (Gutzwiller) [Hu et al. (2013)](https://doi.org/10.48550/arxiv.1304.2630) |  |
+|  | best projected | -0.5010(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 |  | best extrapolated | -0.511 &#9675; | DMRG [Gong et al. (2013)](https://doi.org/10.48550/arxiv.1311.5962) |  |
 | square 10x10, J2 = 0.46 | best variational | **-0.50744** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 | square 10x10, J2 = 0.48 | best variational | **-0.50231** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
@@ -169,16 +170,16 @@ The verifier can measure 778 of them today.
 |  | best projected | -0.4853(4) | FN-GFMC (PEPS) [Lin et al. (2024)](https://doi.org/10.1103/physrevb.109.235133) |  |
 |  | best extrapolated | -0.488 &#9675; | DMRG [Gong et al. (2013)](https://doi.org/10.48550/arxiv.1311.5962) |  |
 | square 10x10, J2 = 0.6 | best variational | **-0.47839** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
-|  | best projected | -0.464788 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.4690(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 10x10, J2 = 0.65 | best variational | **-0.494672** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 10x10, J2 = 0.7 | best variational | **-0.519035** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.494262 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.8 | best variational | **-0.57413** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-|  | best projected | -0.54604 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.5702(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 10x10, J2 = 0.9 | best variational | **-0.63417** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.601842 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 1 | best variational | **-0.69670(2)** | VMC (RBM) [Chen et al. (2022)](https://doi.org/10.48550/arxiv.2206.14307) |  |
-|  | best projected | -0.659863 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.6901(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 12x12, open, J2 = 0.2 | best variational | **-0.56861(7)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, open, J2 = 0.3 | best variational | **-0.53884(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, open, J2 = 0.4 | best variational | **-0.51109(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
