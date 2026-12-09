@@ -2,9 +2,15 @@
 
 How QMBL turns a pull request into a listed entry. Contributors do not need any of this.
 
+0. **Welcome.** Within about 15 minutes of a pull request from outside the organisation opening,
+   `.github/workflows/welcome.yml` thanks the author and says what happens next (once per pull
+   request). Set the label `in review` when you start reading the code and `measuring` when the
+   re-measurement starts; the arena on qmbl.org shows these steps.
 1. **Format.** CI (`.github/workflows/validate.yml`) runs `scripts/validate.mjs` on the pull
-   request. Nothing else happens until it passes.
-2. **Limits.** One live entry per system and instance (CI checks it). Each of the two
+   request. Nothing else happens until it passes. A pull request from a new GitHub account waits
+   for "Approve and run" on the pull request page before CI starts.
+2. **Limits.** One live entry per system and instance, and one per checkpoint and instance (CI
+   checks both). Each of the two
    measurements runs at most 4 GPU-hours (`<max hours>` = 4 below).
 3. **Re-measure** on a GPU host with a checkout of the [verifier](https://github.com/quantum-many-body-leaderboard/verifier), in its environment
    (`requirements.txt`, plus `requirements-torch.txt`, `-julia.txt` or `-mps.txt` for those
