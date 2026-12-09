@@ -1,6 +1,6 @@
 # Answer every new pull request from outside the organisation with one comment: thanks, what
-# QMBL does with the entry, and what the entrant should do meanwhile. Maintainers set the step
-# labels ("in review", "measuring") by hand; the arena on qmbl.org shows "submitted" until then.
+# QMBL does with the entry, and what the entrant should do meanwhile; and label it "in review"
+# (the arena on qmbl.org shows the step: waiting for QMBL's review). Maintainers set "measuring" by hand.
 #
 # A schedule, not pull_request_target: GitHub blocks pull_request_target on public repositories
 # unless an Actions policy allows it (since 2026-12-02), and a scheduled run never sees anything
@@ -24,6 +24,7 @@ on:
 
 permissions:
   pull-requests: write
+  issues: write
 
 env:
   SINCE: "2026-12-09T14:00:00Z"
@@ -46,6 +47,7 @@ jobs:
           $MARKER
           EOF
             gh pr comment "$1" --repo "$REPO" --body-file body.md
+            gh api -X POST "repos/$REPO/issues/$1/labels" -f "labels[]=in review" > /dev/null
             echo "welcomed #$1 ($author)"
           }
           if [ -n "$PR" ]; then welcome "$PR"; exit 0; fi

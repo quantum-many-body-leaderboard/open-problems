@@ -4,8 +4,8 @@ How QMBL turns a pull request into a listed entry. Contributors do not need any 
 
 0. **Welcome.** Within about 15 minutes of a pull request from outside the organisation opening,
    `.github/workflows/welcome.yml` thanks the author and says what happens next (once per pull
-   request). Set the label `in review` when you start reading the code and `measuring` when the
-   re-measurement starts; the arena on qmbl.org shows these steps.
+   request) and labels it `in review`. Set `measuring` when the re-measurement starts; the arena on
+   qmbl.org shows these steps.
 1. **Format.** CI (`.github/workflows/validate.yml`) runs `scripts/validate.mjs` on the pull
    request. Nothing else happens until it passes. A pull request from a new GitHub account waits
    for "Approve and run" on the pull request page before CI starts.
