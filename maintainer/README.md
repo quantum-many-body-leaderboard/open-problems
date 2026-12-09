@@ -2,7 +2,7 @@
 
 How QMBL turns a pull request into a listed entry. Contributors do not need any of this.
 
-0. **Welcome.** Within about 15 minutes of a pull request from outside the organisation opening,
+0. **Welcome.** When a pull request from outside the organisation opens,
    `.github/workflows/welcome.yml` thanks the author and says what happens next (once per pull
    request) and labels it `in review`. Set `measuring` when the re-measurement starts; the arena on
    qmbl.org shows these steps.
