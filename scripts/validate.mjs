@@ -133,6 +133,7 @@ export function validate(root, qmbl) {
   }
 
   const live = new Map();
+  const states = new Map();
   for (const [dir, files] of entries) {
     const where = `submissions/${dir}`;
     const [model, name, entry] = dir.split("/");
@@ -181,6 +182,12 @@ export function validate(root, qmbl) {
     const key = `${meta.system.trim().toLowerCase()}\u0000${meta.instance}`;
     if (live.has(key)) errors.push(`${where}: ${meta.system} already has an entry on ${meta.instance} (${live.get(key)}); one live entry per system and instance - remove the old one in the same pull request`);
     else live.set(key, where);
+    // The same checkpoint under another system name is the same state (2026-12-09): it counts once.
+    if (s.checkpoint_sha256 != null) {
+      const ck = `${String(s.checkpoint_sha256).toLowerCase()}\u0000${meta.instance}`;
+      if (states.has(ck)) errors.push(`${where}: the same checkpoint (checkpoint_sha256) is already entered on ${meta.instance} as ${states.get(ck)}; one state counts once`);
+      else states.set(ck, where);
+    }
   }
 
   // results/<model>/<instance>/<entry>.json, written by QMBL after re-measuring an entry

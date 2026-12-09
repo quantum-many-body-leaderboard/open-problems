@@ -122,6 +122,14 @@ test("one live entry per system and instance", () => {
   assert.match(run(root).errors.join("\n"), /already has an entry on J1J2\/square_100_P_0\.5/);
 });
 
+test("one checkpoint counts once per instance, whatever the system is called", () => {
+  const root = repo();
+  entry(root);
+  entry(root, DIR.replace("2026-10-08_example-lab_vit", "2026-10-09_other-lab_vit"),
+    TEMPLATE.replace('date: "2026-10-08"', 'date: "2026-10-09"').replace('system: "Example ViT"', 'system: "Renamed ViT"'));
+  assert.match(run(root).errors.join("\n"), /the same checkpoint \(checkpoint_sha256\) is already entered on J1J2\/square_100_P_0\.5/);
+});
+
 test("deterministic states, dates, folder names, file size", () => {
   const root = repo();
   entry(root, DIR, TEMPLATE.replace('sigma_method: "blocking"', 'sigma_method: "deterministic"'));
