@@ -9,6 +9,9 @@
 # pull_request_target on public repositories unless an Actions policy allows it: this repository's
 # policy "Events of this repository's workflows" (Settings, Actions, Policies; 2026-12-09) does.
 #
+# Skipped for pull requests from a branch of this repository (only maintainers can push one; a
+# private organisation membership shows as CONTRIBUTOR, so author_association alone misses them).
+#
 # workflow_dispatch with a pull request number posts the comment there by hand, whoever opened it
 # (to test the text, or for a pull request this workflow missed). A hidden marker stops repeats.
 name: welcome
@@ -32,8 +35,9 @@ env:
 jobs:
   comment:
     if: >-
-      github.event_name == 'workflow_dispatch' ||
-      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association)
+      github.event_name == 'workflow_dispatch' || (
+      github.event.pull_request.head.repo.full_name != github.repository &&
+      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association))
     runs-on: ubuntu-latest
     steps:
       - name: Post the welcome comment and label
