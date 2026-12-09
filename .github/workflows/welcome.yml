@@ -2,42 +2,56 @@
 # QMBL does with the entry, and what the entrant should do meanwhile. Maintainers set the step
 # labels ("in review", "measuring") by hand; the arena on qmbl.org shows "submitted" until then.
 #
-# pull_request_target runs this repository's copy of the workflow, with a token that can comment,
-# also for pull requests from forks. That is safe only because the job never checks out or runs
-# anything from the pull request: it posts one comment. The author's name reaches the shell as an
-# environment variable, never as ${{ }} text inside the script. Keep it that way.
+# A schedule, not pull_request_target: GitHub blocks pull_request_target on public repositories
+# unless an Actions policy allows it (since 2026-12-02), and a scheduled run never sees anything
+# from a pull request but its number and its author's name. Every 15 minutes the job lists the open
+# pull requests opened since SINCE by someone outside the organisation and comments on each one
+# that has no welcome comment yet (the hidden marker below). The author's name reaches the shell
+# as data from the API, never as ${{ }} text inside the script. Keep it that way.
 #
-# workflow_dispatch with a pull request number posts the same comment by hand (to test the text, or
-# for a pull request this workflow missed).
+# workflow_dispatch with a pull request number posts the comment there by hand, whoever opened it
+# (to test the text, or for a pull request opened before SINCE); without a number it runs the scan.
 name: welcome
 
 on:
-  pull_request_target:
-    types: [opened]
+  schedule:
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       pr:
-        description: pull request number
-        required: true
+        description: pull request number (empty runs the scan)
+        required: false
 
 permissions:
   pull-requests: write
 
+env:
+  SINCE: "2026-12-09T14:00:00Z"
+  MARKER: "<!-- qmbl-welcome -->"
+
 jobs:
   comment:
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association)
     runs-on: ubuntu-latest
     steps:
-      - name: Post the welcome comment
+      - name: Post the welcome comments
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          PR: ${{ github.event.pull_request.number || inputs.pr }}
+          PR: ${{ inputs.pr }}
         run: |
-          author=$(gh pr view "$PR" --repo "$REPO" --json author --jq .author.login)
-          cat > body.md <<EOF
+          welcome() {
+            author=$(gh pr view "$1" --repo "$REPO" --json author --jq .author.login)
+            cat > body.md <<EOF
           Hi @$author, thank you for contributing to frontier quantum many-body physics research. Your entry is in the queue. QMBL re-measures every state with the [verifier](https://github.com/quantum-many-body-leaderboard/verifier) on its own hardware (two independent measurements with new seeds) before it lists the result, and we will post the result in this pull request. If the \`validate\` check fails, please fix the format first. Please do not push new commits unless we ask, because a change sends the entry back to the start of the queue.
+          $MARKER
           EOF
-          gh pr comment "$PR" --repo "$REPO" --body-file body.md
+            gh pr comment "$1" --repo "$REPO" --body-file body.md
+            echo "welcomed #$1 ($author)"
+          }
+          if [ -n "$PR" ]; then welcome "$PR"; exit 0; fi
+          gh api --paginate "repos/$REPO/pulls?state=open&per_page=100" \
+            --jq ".[] | select(.created_at >= \"$SINCE\") | select(.author_association | IN(\"OWNER\", \"MEMBER\", \"COLLABORATOR\") | not) | .number" |
+          while read -r n; do
+            if gh api --paginate "repos/$REPO/issues/$n/comments?per_page=100" --jq '.[].body' | grep -qF "$MARKER"; then continue; fi
+            welcome "$n"
+          done
