@@ -11,7 +11,16 @@
 # requirements-torch/-julia/-mps.txt for those states) on a card picked by the host's own policy;
 # the script never chooses a GPU. The QMBL instance file comes from a current QMBL checkout, so
 # the energy to beat is the live one. Seeds are drawn here, not taken from the entry.
-# The host needs bash, git, curl, sha256sum and the verifier's python, not node.
+# The host needs bash, git, curl, sha256sum, unshare (util-linux, with unprivileged user namespaces)
+# and the verifier's python, not node.
+#
+# The entry's code (its build command and both measurements) runs in maintainer/jail.sh: it sees only
+# the work directory (writable), the verifier and the verifier environment (read-only), with no network,
+# none of this user's other files and no other process. Downloads happen before, outside the jail.
+# VERIFIER_PY is the verifier environment's python (default: python on PATH). CHUNK_SIZE is passed as
+# --chunk-size: NetKet evaluates the local energies in chunks of that many samples, which bounds GPU memory
+# and leaves the energy unchanged (the 8 x 8 GCNN of 2026-12 needs about 1024 on a 40 GB card). SANDBOX=0 runs without
+# the jail (only for code the maintainers trust).
 set -euo pipefail
 entry=$1; inst=$2; work=$3; hours=${4:-4}
 here=$(cd "$(dirname "$0")/.." && pwd)
@@ -82,16 +91,25 @@ if [[ -n $ckpt_url ]]; then
 fi
 
 seeds=($(od -An -N8 -tu4 /dev/urandom))
-cd "$work/code"
-[[ -n $build ]] && bash -c "$build"
+py=$(command -v "${VERIFIER_PY:-python}")
+cp "$inst" "$work/instance.json"; inst=$work/instance.json      # inside the work directory, so the jail sees it
+if [[ ${SANDBOX:-1} == 1 ]]; then
+  venv=$("$py" -c 'import sys; print(sys.prefix)'); base=$("$py" -c 'import sys; print(sys.base_prefix)')
+  jail=("$here/maintainer/jail.sh" "$work" --ro "$verifier" --ro "$venv" --ro "$base" --)
+else
+  jail=()
+fi
+runit() { "${jail[@]}" bash -c 'cd "$1" && shift && "$@"' _ "$work/code" "$@"; }
+[[ -n $build ]] && runit bash -c "$build"
 for s in "${seeds[@]}"; do
   if [[ $framework == mps ]]; then
-    python "$verifier/op_verify.py" mps-score --instance-file "$inst" --mps "$ckpt" --seed "$s" --out "$work/score_$s.json" || true
+    runit "$py" "$verifier/op_verify.py" mps-score --instance-file "$inst" --mps "$ckpt" --seed "$s" --out "$work/score_$s.json" || true
   else
     spec=$entry_point; [[ $framework != flax ]] && spec="$framework:$entry_point"
     args=(--instance-file "$inst" --state "$spec" "${params[@]}" --max-hours "$hours")
     [[ -n $kernel ]] && args+=(--kernel "$kernel")
-    python "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" || true
+    [[ -n ${CHUNK_SIZE:-} ]] && args+=(--chunk-size "$CHUNK_SIZE")
+    runit "$py" "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" || true
   fi
 done
-python "$verifier/op_verify.py" combine --instance-file "$inst" "$work/score_${seeds[0]}.json" "$work/score_${seeds[1]}.json" --out "$work/entry.json"
+"$py" "$verifier/op_verify.py" combine --instance-file "$inst" "$work/score_${seeds[0]}.json" "$work/score_${seeds[1]}.json" --out "$work/entry.json"
