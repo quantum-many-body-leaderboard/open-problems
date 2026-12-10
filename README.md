@@ -48,22 +48,22 @@ The verifier can measure 788 of them today.
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| chain, 16 sites | best variational | **-0.4457625** &#9675; | Dual Spin-Sector VQE, p=16 [Rahaman (2026)](https://doi.org/10.48550/arxiv.2610.10454) |  |
+| chain, 16 sites | best variational | **-0.4457625** &#9675; | VQE [Rahaman (2026)](https://doi.org/10.48550/arxiv.2610.10454) |  |
 | honeycomb 7x7 (98 sites) | best variational | **-0.5421(4)** | VMC (LCN) [Fu et al. (2022)](https://doi.org/10.48550/arxiv.2206.07370) |  |
-| kagome 10x10 (300 sites) | best variational | **-0.435947(3)** | ViT (transformer) nl=8, h=12, d=72... [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
-|  | best extrapolated | -0.4384(3) | ViT (transformer) nl=4,6,8 layers, linear... [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
-| kagome 12x12 (432 sites) | best variational | **-0.435813(2)** | ViT (transformer) nl=8, h=12, d=72... [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+| kagome 10x10 (300 sites) | best variational | **-0.435947(3)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+|  | best extrapolated | -0.4384(3) | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+| kagome 12x12 (432 sites) | best variational | **-0.435813(2)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 |  | best extrapolated | -0.43652(4) | VMC (Gutzwiller) [Iqbal et al. (2014)](https://doi.org/10.1103/physrevb.89.020407) |  |
-| kagome 16x16 (768 sites) | best variational | **-0.435210(2)** | ViT (transformer) nl=8, h=12, d=72... [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+| kagome 16x16 (768 sites) | best variational | **-0.435210(2)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 | kagome 18x18 (972 sites) | best variational | **-0.428737(1)** | VMC (Gutzwiller) [Zhang & Li (2020)](https://doi.org/10.1103/physrevb.102.195106) |  |
 | kagome 20x20 (1200 sites) | best variational | **-0.428718(4)** | VMC (Gutzwiller) [Iqbal et al. (2018)](https://doi.org/10.1103/physrevb.97.115127) |  |
 | kagome 24x24 (1728 sites) | best variational | **-0.42873(1)** | VMC (Gutzwiller) [Iqbal et al. (2018)](https://doi.org/10.1103/physrevb.97.115127) |  |
 | kagome 28x28 (2352 sites) | best variational | **-0.42871(1)** | VMC (Gutzwiller) [Iqbal et al. (2018)](https://doi.org/10.1103/physrevb.97.115127) |  |
 | kagome-2r3x2r3-4x4, 576 sites | best variational | **-0.42872(1)** | VMC (Gutzwiller) [Iqbal et al. (2011)](https://doi.org/10.1103/physrevb.83.100404) |  |
-| kagome 6x6 (108 sites) | best variational | **-0.436788(4)** | ViT (transformer) nl=8, h=12, d=72... [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+| kagome 6x6 (108 sites) | best variational | **-0.436788(4)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 |  | best projected | -0.436072(1) | FN-GFMC (U(1) Dirac spin liquid) [Iqbal et al. (2013)](https://doi.org/10.1103/physrevb.87.060405) |  |
-|  | best extrapolated | -0.4395(4) | ViT (transformer) nl=4,6,8 layers, linear... [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
-| kagome 8x8 (192 sites) | best variational | **-0.436252(3)** | ViT (transformer) nl=8, h=12, d=72... [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+|  | best extrapolated | -0.4395(4) | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+| kagome 8x8 (192 sites) | best variational | **-0.436252(3)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 |  | best projected | -0.435633(8) | FN-GFMC (U(1) Dirac spin liquid) [Iqbal et al. (2013)](https://doi.org/10.1103/physrevb.87.060405) |  |
 |  | best extrapolated | -0.43674(3) | VMC (Gutzwiller) [Iqbal et al. (2013)](https://doi.org/10.1103/physrevb.87.060405) |  |
 | pyrochlore 2x2x2 (128 sites) | best variational | **-0.49229(7)** | VMC (PP + RBM) [Pohle et al. (2023)](https://doi.org/10.48550/arxiv.2311.11561) | *uses [mVMC](https://github.com/issp-center-dev/mVMC)* |
@@ -118,7 +118,7 @@ The verifier can measure 788 of them today.
 | honeycomb 7x7 (98 sites), J2 = 0.2 | best variational | **-0.4538(4)** | VMC (LCN) [Fu et al. (2022)](https://doi.org/10.48550/arxiv.2206.07370) |  |
 | square 6x6, J2 = 0.35 | best variational | **-0.54134(1)** | VMC (Gutzwiller) [Becca et al. (2010)](https://doi.org/10.1007/978-3-642-10589-0_15) |  |
 | square 8x8, open, J2 = 0.2 | best variational | **-0.55922(1)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 8x8, open, J2 = 0.5 | best variational | **-0.4833** &#9675; | PEPS D=4 [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
+| square 8x8, open, J2 = 0.5 | best variational | **-0.4833** &#9675; | VMC (PEPS) [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
 | square 8x8, open, J2 = 0.8 | best variational | **-0.50065(3)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 8x8, J2 = 0.1 | best variational | **-0.633093** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 0.2 | best variational | **-0.594508** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
@@ -130,7 +130,7 @@ The verifier can measure 788 of them today.
 | square 8x8, J2 = 0.48 | best extrapolated | -0.5034(4) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 8x8, J2 = 0.5 | best variational | **-0.498963(2)** | VMC (RBM + PP) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | *uses [mVMC](https://github.com/issp-center-dev/mVMC)* |
 |  | best extrapolated | -0.4992(1) | DMRG [Gong et al. (2013)](https://doi.org/10.48550/arxiv.1311.5962) |  |
-|  | best approximate | -0.4879 &#9675; | vDBF eps=4e-4, n_rots=50 [Shrikhande et al. (2026)](https://doi.org/10.1103/kq3v-whcq) |  |
+|  | best approximate | -0.4879 &#9675; | vDBF [Shrikhande et al. (2026)](https://doi.org/10.1103/kq3v-whcq) |  |
 | square 8x8, J2 = 0.52 | best extrapolated | -0.4941(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 8x8, J2 = 0.55 | best variational | **-0.488820(2)** | VMC (RBM + PP) [Nomura & Imada (2021)](https://doi.org/10.1103/physrevx.11.031034) | *uses [mVMC](https://github.com/issp-center-dev/mVMC)* |
 |  | best extrapolated | -0.4891(1) | DMRG [Gong et al. (2013)](https://doi.org/10.48550/arxiv.1311.5962) |  |
@@ -144,16 +144,16 @@ The verifier can measure 788 of them today.
 | square 10x10, open, J2 = 0.2 | best variational | **-0.56508(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.3 | best variational | **-0.53612(1)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.4 | best variational | **-0.50932(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 10x10, open, J2 = 0.5 | best variational | **-0.4861** &#9675; | PEPS D=4 [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
+| square 10x10, open, J2 = 0.5 | best variational | **-0.4861** &#9675; | VMC (PEPS) [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
 | square 10x10, open, J2 = 0.6 | best variational | **-0.4663902** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.7 | best variational | **-0.4735927** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.8 | best variational | **-0.5156825** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, J2 = 0.1 | best variational | **-0.631365** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-|  | best projected | -0.608385 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.608385 &#9675; | cCCSD [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.2 | best variational | **-0.592982** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.59039(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 10x10, J2 = 0.3 | best variational | **-0.556912** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-|  | best projected | -0.533178 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.533178 &#9675; | cCCSD [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.4 | best variational | **-0.524361** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.51901(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 |  | best extrapolated | -0.5253 &#9675; | DMRG [Gong et al. (2013)](https://doi.org/10.48550/arxiv.1311.5962) |  |
@@ -173,11 +173,11 @@ The verifier can measure 788 of them today.
 |  | best projected | -0.4690(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 10x10, J2 = 0.65 | best variational | **-0.494672** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 10x10, J2 = 0.7 | best variational | **-0.519035** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-|  | best projected | -0.494262 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.494262 &#9675; | cCCSD [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.8 | best variational | **-0.57413** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.5702(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 10x10, J2 = 0.9 | best variational | **-0.63417** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-|  | best projected | -0.601842 &#9675; | cCCSD 2x2 tiles [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
+|  | best projected | -0.601842 &#9675; | cCCSD [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 1 | best variational | **-0.69670(2)** | VMC (RBM) [Chen et al. (2022)](https://doi.org/10.48550/arxiv.2206.14307) |  |
 |  | best projected | -0.6901(1) | FN-GFMC (RBM) [10.1088/1674-1056/ac615f](https://doi.org/10.1088/1674-1056/ac615f) |  |
 | square 10x10, J2 = 1.2 | best variational | **-0.82565(3)** | VMC (RBM) [Chen et al. (2022)](https://doi.org/10.48550/arxiv.2206.14307) |  |
@@ -259,14 +259,14 @@ The verifier can measure 788 of them today.
 | instance | value | energy | method | code |
 |---|---|---|---|---|
 | square 8x8, J = 0.8, Jd = 1 | best variational | **-0.449829** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
-|  | best extrapolated | -0.45001(3) | VMC + ViT combined zero-variance extrapolation [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
+|  | best extrapolated | -0.45001(3) | VMC (Gutzwiller) [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
 | square 10x10, J = 0.8, Jd = 1 | best variational | **-0.449342(4)** | VMC (ConvNeXt) [Nutakki et al. (2025)](https://doi.org/10.1103/ybgv-35jm) | [NeuralQXLab/convnextnnqs](https://github.com/NeuralQXLab/convnextnnqs) |
 |  | best extrapolated | -0.44947 &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
 | square 12x12, J = 0.7, Jd = 1 | best variational | **-0.37627** &#9675; | VMC (Gutzwiller) [Chen & Liu (2026)](https://doi.org/10.1103/hvlq-d179) |  |
 | square 12x12, J = 0.8, Jd = 1 | best variational | **-0.449078** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
-|  | best extrapolated | -0.4493(1) | VMC + ViT combined zero-variance extrapolation [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
+|  | best extrapolated | -0.4493(1) | VMC (Gutzwiller) [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
 | square 14x14, J = 0.8, Jd = 1 | best variational | **-0.448929** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
-|  | best extrapolated | -0.4497(1) | Z3000 + 2 Lanczos steps, zero-variance... [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
+|  | best extrapolated | -0.4497(1) | VMC (Gutzwiller) [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
 | square 16x16, J = 0.7, Jd = 1 | best variational | **-0.37642** &#9675; | VMC (Gutzwiller) [Chen & Liu (2026)](https://doi.org/10.1103/hvlq-d179) |  |
 | square 16x16, J = 0.8, Jd = 1 | best variational | **-0.448881** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
 | square 18x18, J = 0.8, Jd = 1 | best variational | **-0.448859** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
@@ -290,7 +290,7 @@ The verifier can measure 788 of them today.
 |  | best projected | -0.7547 &#9675; | FN-GFMC (SCALE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) |  |
 | rectangular 16x32, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.7371** &#9675; | VMC (SCALE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) | *uses [LaQX](https://github.com/bytedance/laqx)* |
 |  | best projected | -0.7406 &#9675; | FN-GFMC (SCALE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) |  |
-| rectangular 4x12, U = 8, n = 0.875 | best variational | **-0.7662** &#9675; | Deep BF with one Lanczos step [Huang et al. (2026)](https://doi.org/10.48550/arxiv.2609.26544) |  |
+| rectangular 4x12, U = 8, n = 0.875 | best variational | **-0.7662** &#9675; | VMC (NNBF) [Huang et al. (2026)](https://doi.org/10.48550/arxiv.2609.26544) |  |
 |  | best extrapolated | -0.77 &#9675; | VMC (NNBF) [Luo & Clark (2019)](https://doi.org/10.1103/physrevlett.122.226401) |  |
 | rectangular 4x16, open, U = 8, n = 0.875 | best variational | **-0.6853698** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 |  | best extrapolated | -0.68554(4) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
@@ -384,16 +384,16 @@ The verifier can measure 788 of them today.
 |  | best projected | -0.9252(1) | CP-AFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
 | square 8x8, U = 4, n = 0.875 | best variational | **-1.01391(8)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
 |  | best projected | -1.01923(6) | CP-AFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
-|  | best extrapolated | -1.013027(3) | vDBF eps=4e-4, zero-variance extrapolation [Shrikhande et al. (2026)](https://doi.org/10.1103/kq3v-whcq) |  |
-|  | best approximate | -0.98445 &#9675; | vDBF eps=1e-3, n_rots=50 [Shrikhande et al. (2026)](https://doi.org/10.1103/kq3v-whcq) |  |
+|  | best extrapolated | -1.013027(3) | vDBF [Shrikhande et al. (2026)](https://doi.org/10.1103/kq3v-whcq) |  |
+|  | best approximate | -0.98445 &#9675; | vDBF [Shrikhande et al. (2026)](https://doi.org/10.1103/kq3v-whcq) |  |
 | square 8x8, U = 8, n = 0.875 | best variational | **-0.7532** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
 |  | best projected | -0.7616(1) | CP-AFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
 | square 8x8, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.75058(1)** | VMC (transformer BF) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2604.21978) |  |
 |  | best extrapolated | -0.7540(4) | VMC (transformer BF) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2604.21978) |  |
 | square 10x10, U = 4, n = 0.8 | best variational | **-1.11097(6)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
-|  | best projected | -1.11378(3) | CP/UHF [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
+|  | best projected | -1.11378(3) | CP-AFQMC (UHF) [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square 12x12, U = 4, n &asymp; 0.8056 | best variational | **-1.1061** &#9675; | VMC (tensor BF) [Liang (2025)](https://doi.org/10.48550/arXiv.2507.01856) |  |
-|  | best projected | -1.10912(3) | CP/UHF [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
+|  | best projected | -1.10912(3) | CP-AFQMC (UHF) [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square 12x12, U = 2, n &asymp; 0.8333 | best variational | **-1.29500(3)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
 | square 12x12, U = 4, n &asymp; 0.8333 | best variational | **-1.0751(1)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
 | square 12x12, U = 6, n &asymp; 0.8333 | best variational | **-0.92516(5)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
@@ -590,7 +590,7 @@ The verifier can measure 788 of them today.
 | square 11x11, open, h = 2.8 | best variational | **-2.99099** &#9675; | full update (PEPS) [Lubasch et al. (2014)](https://doi.org/10.1103/physrevb.90.064425) |  |
 | square 11x11, open, h = 2.9 | best variational | **-3.08073** &#9675; | full update (PEPS) [Lubasch et al. (2014)](https://doi.org/10.1103/physrevb.90.064425) |  |
 | square 11x11, open, h = 3 | best variational | **-3.1721** &#9675; | full update (PEPS) [Lubasch et al. (2014)](https://doi.org/10.1103/physrevb.90.064425) |  |
-|  | best projected | -3.17212(4) | cp-AFQMC-re-anchoring (rank-4 tensor-train... [Yu et al. (2024)](https://doi.org/10.48550/arxiv.2411.07194) |  |
+|  | best projected | -3.17212(4) | CP-AFQMC (tensor train) [Yu et al. (2024)](https://doi.org/10.48550/arxiv.2411.07194) |  |
 | square 11x11, open, h = 3.1 | best variational | **-3.26457** &#9675; | full update (PEPS) [Lubasch et al. (2014)](https://doi.org/10.1103/physrevb.90.064425) |  |
 | square 11x11, open, h = 3.2 | best variational | **-3.35785** &#9675; | full update (PEPS) [Lubasch et al. (2014)](https://doi.org/10.1103/physrevb.90.064425) |  |
 | square 11x11, open, h = 3.5 | best variational | **-3.64116** &#9675; | full update (PEPS) [Lubasch et al. (2014)](https://doi.org/10.1103/physrevb.90.064425) |  |
@@ -1133,20 +1133,20 @@ The verifier can measure 788 of them today.
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| square cell, N = 18, rs = 0.1, unpolarized | best projected | 40.13(1) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
-| square cell, N = 18, rs = 0.5, unpolarized | best projected | 0.5007(2) | phaseless AFQMC, plane-wave basis up to M=300 [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
-| square cell, N = 18, rs = 1, unpolarized | best projected | -0.2580(1) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
-| square cell, N = 18, rs = 2, unpolarized | best projected | -0.2717(1) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 18, rs = 0.1, unpolarized | best projected | 40.13(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 18, rs = 0.5, unpolarized | best projected | 0.5007(2) | ph-AFQMC (HF) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 18, rs = 1, unpolarized | best projected | -0.2580(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 18, rs = 2, unpolarized | best projected | -0.2717(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 21, rs = 10, polarized | best variational | **-0.08492(4)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 21, rs = 20, polarized | best variational | **-0.04634(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 21, rs = 30, polarized | best variational | **-0.031965(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 21, rs = 40, polarized | best variational | **-0.024434(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 21, rs = 5, polarized | best variational | **-0.1451(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 21, rs = 75, polarized | best variational | **-0.013457(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 26, rs = 0.1, unpolarized | best projected | 45.81(1) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
-| square cell, N = 26, rs = 0.5, unpolarized | best projected | 0.7326(8) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 26, rs = 0.1, unpolarized | best projected | 45.81(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 26, rs = 0.5, unpolarized | best projected | 0.7326(8) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 26, rs = 1, unpolarized | best variational | **-0.1921(3)** | VMC (SJB) [10.1103/PhysRevB.53.7376](https://doi.org/10.1103/PhysRevB.53.7376) |  |
-|  | best projected | -0.1961(1) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+|  | best projected | -0.1961(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 26, rs = 10, unpolarized | best variational | **-0.08433(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 26, rs = 20, unpolarized | best variational | **-0.04587(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 26, rs = 30, unpolarized | best variational | **-0.03166(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
@@ -1158,10 +1158,10 @@ The verifier can measure 788 of them today.
 | square cell, N = 37, rs = 40, polarized | best variational | **-0.024379(4)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 37, rs = 5, polarized | best variational | **-0.14373(4)** | VMC (NCT) [Xie et al. (2023)](https://doi.org/10.21468/scipostphys.14.6.154) | [fermiflow/CoulombGas](https://github.com/fermiflow/CoulombGas) |
 | square cell, N = 37, rs = 75, polarized | best variational | **-0.0134380(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-| square cell, N = 42, rs = 0.1, unpolarized | best projected | 42.17(1) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
-| square cell, N = 42, rs = 0.5, unpolarized | best projected | 0.5922(9) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 42, rs = 0.1, unpolarized | best projected | 42.17(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+| square cell, N = 42, rs = 0.5, unpolarized | best projected | 0.5922(9) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 42, rs = 1, unpolarized | best variational | **-0.2225(3)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
-|  | best projected | -0.2309(2) | fixed-node DMC with backflow nodal structure... [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
+|  | best projected | -0.2309(2) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 42, rs = 10, unpolarized | best variational | **-0.08450(2)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 42, rs = 20, unpolarized | best variational | **-0.045895(5)** | VMC (SJ) [10.1103/PhysRevB.48.12037](https://doi.org/10.1103/PhysRevB.48.12037) |  |
 | square cell, N = 42, rs = 30, unpolarized | best variational | **-0.031675(5)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
