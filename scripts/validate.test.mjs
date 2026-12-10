@@ -155,3 +155,16 @@ test("results must belong to an entry", () => {
   assert.equal(e.length, 2, e.join("\n"));
   assert.match(e.join("\n"), /no entry submissions\/J1J2\/square_100_P_0\.5\/2026-10-01_other_x/);
 });
+
+test("a licence is required from 2026-12-11", () => {
+  const dated = TEMPLATE.replace('date: "2026-10-08"', 'date: "2026-12-11"');
+  const dir = DIR.replace("2026-10-08", "2026-12-11");
+  const root = repo(); entry(root, dir, dated.replace(/^  licence:.*\n/m, ""));
+  assert.match(run(root).errors.join("\n"), /state\.licence is missing/);
+  const root2 = repo(); entry(root2, dir, dated);
+  assert.deepEqual(run(root2).errors, []);
+  const root3 = repo(); entry(root3, DIR, TEMPLATE.replace(/^  licence:.*\n/m, ""));
+  assert.deepEqual(run(root3).errors, [], "an entry from before 2026-12-11 needs none");
+  const root4 = repo(); entry(root4, dir, dated.replace('licence: "Apache-2.0"', 'licence: "free to use"'));
+  assert.match(run(root4).errors.join("\n"), /licence: "free to use" does not match/);
+});

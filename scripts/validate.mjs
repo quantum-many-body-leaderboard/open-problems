@@ -17,6 +17,7 @@ import { loadQmbl, isSolved } from "./targets.mjs";
 const ENTRY_DIR = /^(\d{4}-\d{2}-\d{2})_[a-z0-9]+(?:-[a-z0-9]+)*_[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX_FILE_BYTES = 5 * 1024 * 1024; // checkpoints and samples live elsewhere, linked from metadata
 const LOG = name => name === "log.txt" || name.endsWith(".log");
+const LICENCE_FROM = "2026-12-11"; // state.licence is required from this entry date on
 
 // ---------------------------------------------------------------- plain YAML
 function scalar(raw, where) {
@@ -176,6 +177,11 @@ export function validate(root, qmbl) {
       errors.push(`${where}/metadata.yaml: a ${fw} state needs checkpoint_url`);
     if ((s.checkpoint_url == null) !== (s.checkpoint_sha256 == null))
       errors.push(`${where}/metadata.yaml: checkpoint_url and checkpoint_sha256 go together`);
+    // A licence that lets QMBL re-run the state and keep a copy of the checkpoint (QMBL RULES.md
+    // section 8.3), required from 2026-12-11. For an older entry the maintainer reads it from the
+    // code's repository when publishing (maintainer/publish.mjs --licence).
+    if (s.licence == null && meta.date >= LICENCE_FROM)
+      errors.push(`${where}/metadata.yaml: state.licence is missing: the SPDX id of the licence of the code and the checkpoint, e.g. Apache-2.0`);
     if (s.kernel != null && fw !== "flax") errors.push(`${where}/metadata.yaml: a local-energy kernel goes with a flax state only`);
     if (meta.compute && meta.compute.gpu_hours == null && meta.compute.cpu_core_hours == null)
       errors.push(`${where}/metadata.yaml: give compute.gpu_hours or compute.cpu_core_hours`);

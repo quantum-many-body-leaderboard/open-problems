@@ -29,7 +29,11 @@ How QMBL turns a pull request into a listed entry. Contributors do not need any 
 
        node maintainer/publish.mjs <entry folder> work/<entry>/entry.json <pull request URL>
 
-   writes `results/<model>/<instance>/<entry>.json`. Commit it to the pull request's branch (or
+   writes `results/<model>/<instance>/<entry>.json` and copies the checkpoint, checked against its
+   SHA-256, to release `v1` of [checkpoints](https://github.com/quantum-many-body-leaderboard/checkpoints)
+   (`links.checkpoint_copy`; needs `gh` with write access there). It copies only under a licence:
+   `state.licence`, required from 2026-12-11; for an older entry, read the licence in the code's
+   repository and pass `--licence <SPDX id>`. Commit it to the pull request's branch (or
    right after merging), merge, then start the qmbl.org build (`pages` workflow, `workflow_dispatch`
    on quantum-many-body-leaderboard/quantum-many-body-leaderboard), which reads `targets/` and
    `results/` from this repository. The README's leaderboard follows without a hand step: the merge

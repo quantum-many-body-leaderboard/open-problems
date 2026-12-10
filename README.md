@@ -2528,9 +2528,10 @@ simulation cells; hydrogen chains and sheets in continuous space, and in Gaussia
 2. Measure it yourself: the energy per site as qmbl.org prints it (S.S per site for spin models,
    total / N for fermions), with its error bar if you have one.
 3. Publish the code at a fixed commit and the checkpoint (the parameter file or the MPS file), for
-   example on GitHub and Zenodo. Please use an open licence (for example Apache-2.0 or MIT for the
-   code, CC BY 4.0 for the checkpoint) so that others may build on them, and if your state starts
-   from another entry's checkpoint, name that entry in your `README.md`. Neither is required.
+   example on GitHub and Zenodo, under an open licence (for example Apache-2.0 or MIT for the
+   code, CC BY 4.0 for the checkpoint), and give it as `state.licence` in `metadata.yaml`. QMBL
+   keeps a copy of every checkpoint, so an entry stays checkable if the download disappears. If
+   your state starts from another entry's checkpoint, please name that entry in your `README.md`.
 4. Copy `template/` to `submissions/<model>/<instance>/<YYYY-MM-DD>_<team>_<method>/`, fill in
    `metadata.yaml` and `README.md`, add your measurement log and the output of `logpsi-check`,
    and open a pull request. CI checks the format.

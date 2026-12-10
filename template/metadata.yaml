@@ -20,6 +20,7 @@ state:
   code_url: "https://github.com/example/example-vit/tree/0123456789abcdef0123456789abcdef01234567"
   checkpoint_url: "https://zenodo.org/records/0000000/files/state.msgpack"  # parameters, or the MPS HDF5 file
   checkpoint_sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+  licence: "Apache-2.0"             # SPDX id of the licence of the code and the checkpoint; QMBL keeps a copy of the checkpoint
 compute:
   hardware: "1x NVIDIA H100 80GB"
   gpu_hours: 12.5

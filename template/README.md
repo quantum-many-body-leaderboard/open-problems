@@ -2,8 +2,8 @@
 
 What the state is, in a few sentences: the ansatz, its size (parameters), how it was trained
 (optimiser, steps, samples per step, symmetries used), and anything a reader needs to rerun it.
-If the state starts from another entry's checkpoint, name that entry. Give the licence of the code
-and the checkpoint, if they have one.
+If the state starts from another entry's checkpoint, name that entry. If the code and the checkpoint
+have different licences, say which is which (`state.licence` in `metadata.yaml` names both).
 
 ## Measurement
 

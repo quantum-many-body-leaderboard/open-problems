@@ -29,7 +29,8 @@
         "kernel": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_./-]+\\.py:[A-Za-z_][A-Za-z0-9_]*$", "description": "Optional file.py:factory for a bounded local-energy kernel (large fermion systems, flax only)."},
         "code_url": {"type": "string", "pattern": "^https://", "description": "Public code at a fixed commit."},
         "checkpoint_url": {"type": ["string", "null"], "pattern": "^https://", "description": "Public download of the parameter file (flax msgpack, torch state_dict, npz or msgpack pytree, or a file the julia, c or python state reads itself) or, for mps, the HDF5 file. Required for flax, torch, jax and mps."},
-        "checkpoint_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of that file; required with checkpoint_url."}
+        "checkpoint_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of that file; required with checkpoint_url."},
+        "licence": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9.+-]+( (AND|OR|WITH) [A-Za-z0-9.+-]+)*$", "description": "The SPDX id of the licence of the code and the checkpoint, e.g. Apache-2.0, or an SPDX expression such as \"MIT AND CC-BY-4.0\". It must let QMBL re-run the state and keep a copy of the checkpoint (QMBL RULES.md section 8.3). Required for entries dated 2026-12-11 or later."}
       }
     },
     "compute": {
