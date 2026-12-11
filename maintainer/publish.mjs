@@ -7,7 +7,8 @@
 // build; gap_at_measurement and new_record_at_measurement record what held on the day.
 // The listed energy is the entrant's own (metadata.yaml), as on every QMBL row (QMBL RULES.md 8.3;
 // 2026-12-11). QMBL's combined re-measurement admits it and is kept as `remeasured`: the entry is
-// flagged unless the two agree within AGREE_SIGMAS combined error bars.
+// flagged when the submitted energy lies more than AGREE_SIGMAS combined error bars below it. A
+// submitted energy above QMBL's only costs the entrant, so it is not flagged.
 // Every entry is listed (2026-10-12). One that did not verify carries the problems from
 // entry.json as its flags: it takes no record mark and does not count in its system's score.
 //
@@ -76,8 +77,8 @@ if (meta.state.checkpoint_url != null) {
 const E = meta.energy_per_site, S = meta.sigma_per_site ?? null, t = v.target;
 const agreement = Math.abs(E - v.energy_per_site) / Math.hypot(S ?? 0, v.sigma_per_site ?? 0);
 const flags = v.verified ? [] : [...(v.problems ?? ["did not verify"])];
-if (!(agreement <= AGREE_SIGMAS))
-  flags.push(`the submitted energy ${E} lies ${agreement.toFixed(2)} combined error bars from QMBL's re-measurement ${v.energy_per_site} (at most ${AGREE_SIGMAS})`);
+if (E < v.energy_per_site && !(agreement <= AGREE_SIGMAS))
+  flags.push(`the submitted energy ${E} lies ${agreement.toFixed(2)} combined error bars below QMBL's re-measurement ${v.energy_per_site} (at most ${AGREE_SIGMAS})`);
 const gap = t ? (E - t.energy_per_site) / Math.abs(t.energy_per_site) : null;
 const record = !flags.length && (t ? t.energy_per_site - E > RECORD_SIGMAS * Math.hypot(S ?? 0, t.sigma_per_site ?? 0) : v.new_record);
 const result = {

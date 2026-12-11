@@ -26,8 +26,8 @@ How QMBL turns a pull request into a listed entry. Contributors do not need any 
    not below an exact one. Below a projected or extrapolated energy is allowed, but the entry lists
    those references; a second measurement with a different sampler comes before any public claim.
    The listed energy is the entrant's own, as on every QMBL row (2026-12-11): `publish.mjs` keeps
-   QMBL's combined value as `remeasured` and flags the entry unless the two agree within 2.5
-   combined sigma.
+   QMBL's combined value as `remeasured` and flags the entry when the entrant's value lies more
+   than 2.5 combined sigma below it (a value above QMBL's only costs the entrant).
 5. **Publish** every entry, verified or not:
 
        node maintainer/publish.mjs <entry folder> work/<entry>/entry.json <pull request URL>
