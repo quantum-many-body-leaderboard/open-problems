@@ -1,0 +1,64 @@
+{
+ "entry": "submissions/HEG2D/square_42_P_21_21_20/2026-12-09_patunz_sjb",
+ "instance_id": "HEG2D/square_42_P_21_21_20",
+ "system": "Slater-Jastrow-backflow (Claude Code)",
+ "team": "patunz",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": -0.04623531,
+ "sigma_per_site": 4.642e-7,
+ "remeasured": {
+  "energy_per_site": -0.046234773137668855,
+  "sigma_per_site": 0.0000017550225283894064,
+  "agreement_sigmas": 0.296
+ },
+ "measured": "2026-12-11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "target_at_measurement": {
+  "energy_per_site": -0.045895,
+  "sigma_per_site": 0.000005,
+  "method": "VMC",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037"
+ },
+ "gap_at_measurement": -0.007414968950866182,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 4057881476,
+   "energy_per_site": -0.0462331220643777,
+   "sigma_per_site": 0.0000025090972358075905,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 60.77789894799935,
+   "state_hash": "6afa197e680721f7"
+  },
+  {
+   "seed": 2963674412,
+   "energy_per_site": -0.046236354706054215,
+   "sigma_per_site": 0.000002455716925506642,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 60.093039952000254,
+   "state_hash": "6afa197e680721f7"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100-SXM4-80GB",
+  "gpu_hours": 0.77,
+  "cpu_core_hours": null,
+  "notes": "SR optimisation, 400 measurement blocks and two verifier scores; the GPU was shared with other runs for part of the time, so the hours are an upper estimate"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e",
+  "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_42_P_21_21_20.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_42_P_21_21_20_2026-12-09_patunz_sjb.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7"
+ }
+}

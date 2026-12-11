@@ -1,0 +1,59 @@
+{
+ "entry": "submissions/HEG3D/sc_14_P_7_7_0.4/2026-12-09_patunz_sjb",
+ "instance_id": "HEG3D/sc_14_P_7_7_0.4",
+ "system": "Slater-Jastrow-backflow (Claude Code)",
+ "team": "patunz",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": 5.68202367,
+ "sigma_per_site": 0.0013035871,
+ "remeasured": {
+  "energy_per_site": 5.681833248109886,
+  "sigma_per_site": 0.0010436083737296645,
+  "agreement_sigmas": 0.114
+ },
+ "measured": "2026-12-11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 89049611,
+   "energy_per_site": 5.682898146657858,
+   "sigma_per_site": 0.001488911346638457,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 29.016741661995184,
+   "state_hash": "24152290c7a67f82"
+  },
+  {
+   "seed": 4206681316,
+   "energy_per_site": 5.680804817688516,
+   "sigma_per_site": 0.001463194902717384,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 29.173962179993396,
+   "state_hash": "24152290c7a67f82"
+  }
+ ],
+ "compute": {
+  "hardware": "Intel N95, 4 cores",
+  "gpu_hours": null,
+  "cpu_core_hours": 3,
+  "notes": "SR optimisation, 50 measurement blocks and two verifier scores"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e",
+  "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_14_P_7_7_0.4.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_14_P_7_7_0.4_2026-12-09_patunz_sjb.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7"
+ }
+}

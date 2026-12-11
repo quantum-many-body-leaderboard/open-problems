@@ -1,0 +1,59 @@
+{
+ "entry": "submissions/HEG3D/sc_54_P_27_27_15/2026-12-09_patunz_sjb",
+ "instance_id": "HEG3D/sc_54_P_27_27_15",
+ "system": "Slater-Jastrow-backflow (Claude Code)",
+ "team": "patunz",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": -0.04017502,
+ "sigma_per_site": 0.0000011564,
+ "remeasured": {
+  "energy_per_site": -0.040178483683284145,
+  "sigma_per_site": 0.0000022198240316345987,
+  "agreement_sigmas": 1.384
+ },
+ "measured": "2026-12-11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2260014944,
+   "energy_per_site": -0.04018076294351688,
+   "sigma_per_site": 0.000003318623491264355,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 118.21409427499748,
+   "state_hash": "38e2cc43d4ae2770"
+  },
+  {
+   "seed": 353706466,
+   "energy_per_site": -0.040176638138754446,
+   "sigma_per_site": 0.000002986230251198388,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 117.97560591199726,
+   "state_hash": "38e2cc43d4ae2770"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100-SXM4-80GB",
+  "gpu_hours": 0.17,
+  "cpu_core_hours": null,
+  "notes": "SR optimisation, 200 measurement blocks and two verifier scores"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e",
+  "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_54_P_27_27_15.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_54_P_27_27_15_2026-12-09_patunz_sjb.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7"
+ }
+}

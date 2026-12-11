@@ -1,0 +1,64 @@
+{
+ "entry": "submissions/HEG2D/square_26_P_13_13_10/2026-12-09_patunz_sjb",
+ "instance_id": "HEG2D/square_26_P_13_13_10",
+ "system": "Slater-Jastrow-backflow (Claude Code)",
+ "team": "patunz",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": -0.08533625,
+ "sigma_per_site": 0.0000014405,
+ "remeasured": {
+  "energy_per_site": -0.08534133621699737,
+  "sigma_per_site": 0.000004774642667162135,
+  "agreement_sigmas": 1.02
+ },
+ "measured": "2026-12-11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "target_at_measurement": {
+  "energy_per_site": -0.08433,
+  "sigma_per_site": 0.000024999999999999998,
+  "method": "VMC",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "gap_at_measurement": -0.011932289813826635,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3230649850,
+   "energy_per_site": -0.08534979661588654,
+   "sigma_per_site": 0.000006641815719976625,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 137.48987431899877,
+   "state_hash": "370a013c4b282ba4"
+  },
+  {
+   "seed": 1550617525,
+   "energy_per_site": -0.08533228813307871,
+   "sigma_per_site": 0.000006868623508168386,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 108.88743143400643,
+   "state_hash": "370a013c4b282ba4"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100-SXM4-80GB",
+  "gpu_hours": 0.26,
+  "cpu_core_hours": 26,
+  "notes": "SR optimisation, 400 measurement blocks and two verifier scores; the GPU was shared with other runs for part of the time, so the hours are an upper estimate"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e",
+  "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_26_P_13_13_10.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_26_P_13_13_10_2026-12-09_patunz_sjb.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7"
+ }
+}

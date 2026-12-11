@@ -1,0 +1,59 @@
+{
+ "entry": "submissions/J1J2/square_144_P_0.52/2026-12-03_patunz_gcnn",
+ "instance_id": "J1J2/square_144_P_0.52",
+ "system": "GCNN with Marshall-sign prefactor (Claude Code)",
+ "team": "patunz",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": -0.49120333,
+ "sigma_per_site": 0.0000331,
+ "remeasured": {
+  "energy_per_site": -0.4912158788089313,
+  "sigma_per_site": 0.000017570496169700343,
+  "agreement_sigmas": 0.335
+ },
+ "measured": "2026-12-11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 272094425,
+   "energy_per_site": -0.4912286430173097,
+   "sigma_per_site": 0.000025190672380187187,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 5938.960247965995,
+   "state_hash": "469916666dd27da6"
+  },
+  {
+   "seed": 2881883471,
+   "energy_per_site": -0.4912037854384484,
+   "sigma_per_site": 0.000024519775855197078,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 5904.045308595989,
+   "state_hash": "469916666dd27da6"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100-SXM4-80GB",
+  "gpu_hours": 1.8,
+  "cpu_core_hours": null,
+  "notes": "150 SR steps of 20 s (0.9 h) from the J2 = 0.45 checkpoint (1.7 h, not counted here) and two verifier scores of 28 minutes each"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/patunz/qmbl-j1j2-square/tree/d6857bdf3625dacf6a652d5665fb841925540856",
+  "checkpoint": "https://github.com/patunz/qmbl-j1j2-square/raw/d6857bdf3625dacf6a652d5665fb841925540856/checkpoints/square_144_P_0.52.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/J1J2_square_144_P_0.52_2026-12-03_patunz_gcnn.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/6"
+ }
+}
