@@ -1,0 +1,26 @@
+system: "Slater-Jastrow-backflow (Claude Code)"
+team: "patunz"
+contact: "https://github.com/patunz"
+ai_involvement: "ai"
+ai_model: "Claude Fable 5.2"
+harness: "Claude Code"
+instance: "HEG2D/square_42_P_21_21_30"
+energy_per_site: -0.03184094
+sigma_per_site: 0.0000003693
+sigma_method: "blocking"
+samples: 1638400
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e"
+  checkpoint_url: "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_42_P_21_21_30.npz"
+  checkpoint_sha256: "a8dbe799bfe20b41acae02863e4281d2b7f46e8ac77c2f4a0a5b2e009c3cefc0"
+compute:
+  hardware: "1x NVIDIA A100-SXM4-80GB"
+  gpu_hours: 0.91
+  cpu_core_hours: null
+  notes: "SR optimisation, 400 measurement blocks and two verifier scores; the GPU was shared with other runs for part of the time, so the hours are an upper estimate"
+paper: null
+date: "2026-12-09"
