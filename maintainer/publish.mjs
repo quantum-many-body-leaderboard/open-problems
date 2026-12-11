@@ -5,6 +5,9 @@
 // The result carries what the page shows (system, team, AI label, re-measured energy, compute,
 // links) so the site needs no YAML. The page recomputes the gap against the live target on every
 // build; gap_at_measurement and new_record_at_measurement record what held on the day.
+// The listed energy is the entrant's own (metadata.yaml), as on every QMBL row (QMBL RULES.md 8.3;
+// 2026-12-11). QMBL's combined re-measurement admits it and is kept as `remeasured`: the entry is
+// flagged unless the two agree within AGREE_SIGMAS combined error bars.
 // Every entry is listed (2026-10-12). One that did not verify carries the problems from
 // entry.json as its flags: it takes no record mark and does not count in its system's score.
 //
@@ -20,6 +23,8 @@ import os from "node:os";
 import path from "node:path";
 import { parseYaml } from "../scripts/validate.mjs";
 
+const AGREE_SIGMAS = 2.5;
+const RECORD_SIGMAS = 2;
 const CHECKPOINTS = { repo: "quantum-many-body-leaderboard/checkpoints", tag: "v1" };
 const argv = process.argv.slice(2);
 const li = argv.indexOf("--licence");
@@ -68,7 +73,13 @@ if (meta.state.checkpoint_url != null) {
   const backSha = back.ok ? crypto.createHash("sha256").update(Buffer.from(await back.arrayBuffer())).digest("hex") : null;
   if (backSha !== sha) { console.error(`the copy at ${copy} does not match (HTTP ${back.status}, SHA-256 ${backSha})`); process.exit(1); }
 }
-const flags = v.verified ? [] : v.problems ?? ["did not verify"];
+const E = meta.energy_per_site, S = meta.sigma_per_site ?? null, t = v.target;
+const agreement = Math.abs(E - v.energy_per_site) / Math.hypot(S ?? 0, v.sigma_per_site ?? 0);
+const flags = v.verified ? [] : [...(v.problems ?? ["did not verify"])];
+if (!(agreement <= AGREE_SIGMAS))
+  flags.push(`the submitted energy ${E} lies ${agreement.toFixed(2)} combined error bars from QMBL's re-measurement ${v.energy_per_site} (at most ${AGREE_SIGMAS})`);
+const gap = t ? (E - t.energy_per_site) / Math.abs(t.energy_per_site) : null;
+const record = !flags.length && (t ? t.energy_per_site - E > RECORD_SIGMAS * Math.hypot(S ?? 0, t.sigma_per_site ?? 0) : v.new_record);
 const result = {
   entry: `submissions/${rel.join("/")}`,
   instance_id: id,
@@ -77,15 +88,15 @@ const result = {
   ai_involvement: meta.ai_involvement,
   ai_model: meta.ai_model ?? null,
   harness: meta.harness ?? null,
-  energy_per_site: v.energy_per_site,
-  sigma_per_site: v.sigma_per_site,
-  claimed_energy_per_site: meta.energy_per_site,
+  energy_per_site: E,
+  sigma_per_site: S,
+  remeasured: { energy_per_site: v.energy_per_site, sigma_per_site: v.sigma_per_site, agreement_sigmas: +agreement.toFixed(3) },
   measured: new Date().toISOString().slice(0, 10),
   verifier: v.verifier,
-  target_at_measurement: v.target,
-  gap_at_measurement: v.gap,
-  new_record_at_measurement: v.verified ? v.new_record : false,
-  verified: Boolean(v.verified),
+  target_at_measurement: t,
+  gap_at_measurement: gap,
+  new_record_at_measurement: record,
+  verified: Boolean(v.verified) && !flags.length,
   flags,
   measurements: v.measurements,
   compute: meta.compute,
@@ -95,6 +106,6 @@ const result = {
 const out = path.join("results", rel[0], rel[1], `${rel[2]}.json`);
 fs.mkdirSync(path.dirname(out), { recursive: true });
 fs.writeFileSync(out, JSON.stringify(result, null, 1) + "\n");
-console.log(`${out}: ${meta.system} on ${id}, E/site ${v.energy_per_site} +- ${v.sigma_per_site}` +
-  (v.gap == null ? "" : `, gap ${(100 * v.gap).toFixed(4)} %`) + (v.verified && v.new_record ? ", NEW RECORD" : "") +
+console.log(`${out}: ${meta.system} on ${id}, E/site ${E} +- ${S} (QMBL ${v.energy_per_site} +- ${v.sigma_per_site}, ${agreement.toFixed(2)} sigma)` +
+  (gap == null ? "" : `, gap ${(100 * gap).toFixed(4)} %`) + (record ? ", NEW RECORD" : "") +
   (flags.length ? `, FLAGGED:\n- ${flags.join("\n- ")}` : ""));
