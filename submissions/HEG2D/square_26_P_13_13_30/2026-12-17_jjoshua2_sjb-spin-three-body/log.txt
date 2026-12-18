@@ -1,0 +1,37 @@
+[heg] HEG2D/square_26_P_13_13_30: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.999 bohr, 153.3 s
+[score] E/electron -0.03193583 +- 4.7e-06 Ha, status fail, qualified False
+[stats] wall_s=525.93 user_s=585.70 sys_s=75.88 max_rss_kb=1740968
+
+== physics gates
+madelung: pass (1.73e-18)
+kinetic_estimators: pass (1.95 sigma)
+continuity: pass (1.65e-11, tol 1e-06)
+repeat: pass (0.0)
+antisymmetry: pass (2.84e-14)
+twist: pass (4.26e-14)
+
+== official logpsi-check
+{
+ "n": 24,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+== independent pure-NumPy parity
+{
+ "n_configs": 24,
+ "max_abs_diff": 8.526512829121202e-14,
+ "sign_exact": true,
+ "params_sha256": "1c79fede6ef1129db3c5197f26f1925ad772088725a4f5e251ae19c7485b38c2"
+}
+
+== compression audit (caudit.py)
+max B (c in 0.08..0.85): -34.18; min B at best c 0.85: -63.77; finite True
+trap: spread m2 0.00162 logpsi 78.31 | compressed-start final m2 [0.0017, 0.0009, 0.003, 0.002, 0.0027, 0.0015, 0.0013, 0.002] (0/8 trapped)
+
+== independent 4096-sample direct VMC (seed 7701)
+E_new = -0.031942990 +- 5.745e-06 Ha/e, var = 2.271e-05 (var_ratio = 0.8404 vs previous PR #42)
+paired dE vs previous PR #42 = -20.46 +- 3.58 uHa/e (-5.71 sigma), ESS_pair = 0.839
