@@ -1,0 +1,28 @@
+system: "RPA-init orbital-backflow SJ (2D)"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, Claude Opus 5.6"
+harness: "Claude Code"
+instance: "HEG2D/square_58_P_29_29_1"
+energy_per_site: -0.20536655593564004
+sigma_per_site: 2.7760971999558212e-05
+sigma_method: "autocorrelation"
+samples: 131072
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/track2_heg/heg_large_n_rpa_bf_model.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/48a7d4bffe900c3cf9cd12a68b51c50590d52c26"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-track2-2026-12-23/square_58_P_29_29_1.msgpack"
+  checkpoint_sha256: "d66c2fc31ac147262cbdcfd48043be61ee33bd3fdfa22474b8229eb3e239ddf4"
+  licence: "MIT"
+compute:
+  hardware: "1 NVIDIA A100 on Google Colab"
+  gpu_hours: 0.190576
+  cpu_core_hours: null
+  notes: "Sum of the two op-verify v1.14.1 score wall times (QMBL_CHILD_SANDBOX=0 on Colab). Excludes training and CPU verification."
+paper: null
+date: "2026-12-23"
