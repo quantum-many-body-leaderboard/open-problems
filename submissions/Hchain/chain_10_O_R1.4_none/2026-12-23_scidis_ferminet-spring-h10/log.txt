@@ -1,0 +1,561 @@
+=== combined.json ===
+{
+  "instance_id": "Hchain/chain_10_O_R1.4_none",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -0.5488758341225637,
+      "sigma_per_site": 8.605874232922621e-06,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 731.8116163350023,
+      "state_hash": "2cd89e3183f09a9b",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -0.548882744227768,
+      "sigma_per_site": 1.1678108503808822e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 220.30490637700132,
+      "state_hash": "2cd89e3183f09a9b",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 0.4763445996646171,
+  "energy_per_site": -0.5488782660343775,
+  "sigma_per_site": 6.927939518078097e-06,
+  "energy_total": -5.488782660343775,
+  "sigma_total": 6.927939518078097e-05,
+  "target": {
+    "energy_per_site": -0.5486588954930001,
+    "sigma_per_site": 1.44709e-05,
+    "method": "VMC",
+    "reference": "J. Hermann, Z. Sch\u00e4tzle and F. No\u00e9, Deep-neural-network solution of the electronic Schr\u00f6dinger equation, Nat. Chem. 12, 891\u2013897 (2020), arXiv:1909.08423, doi:10.1038/s41557-020-0544-y"
+  },
+  "gap": -0.0003998304651204515,
+  "new_record": true,
+  "below_estimates": [
+    {
+      "energy_per_site": -0.5487420000000001,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.548748,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5484600000000001,
+      "bound_type": "extrapolated",
+      "method": "RCCSD"
+    },
+    {
+      "energy_per_site": -0.52284533,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    },
+    {
+      "energy_per_site": -0.5485990000000001,
+      "bound_type": "extrapolated",
+      "method": "SBDMRG"
+    },
+    {
+      "energy_per_site": -0.5484600000000001,
+      "bound_type": "extrapolated",
+      "method": "UCCSD"
+    },
+    {
+      "energy_per_site": -0.522845,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    }
+  ],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== score_1.json ===
+{
+  "instance_id": "Hchain/chain_10_O_R1.4_none",
+  "state": "state.npz",
+  "sampler": "all-electron Gaussian Metropolis, 4096 chains, 50 moves per sample, step tuned to acceptance 0.5 in the first 80 % of 4000 burn-in moves",
+  "energy_total": -5.488758341225637,
+  "sigma_total": 8.605874232922621e-05,
+  "energy_per_site": -0.5488758341225637,
+  "sigma_per_site": 8.605874232922621e-06,
+  "variance_total": 0.007700284673795369,
+  "v_score": null,
+  "einf": null,
+  "dof": 10,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 4096"
+    },
+    {
+      "name": "rhat",
+      "status": "warn",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0137"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 1049513, tail 1045488, IAT 0.99"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.01"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.25, halves z -0.23, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "pass",
+      "detail": "Hill tail index 5.16 (sqrt-n 5.20, 0.1% 5.16)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0002409555686222,
+    "e_rhat_bulk": 1.0002133823077552,
+    "e_rhat_folded": 1.0002409555686222,
+    "logabs_rhat": 1.013697917428863,
+    "logabs_rhat_bulk": 1.013697917428863,
+    "logabs_rhat_folded": 1.0045562245585349,
+    "ess_bulk": 1049512.7043594718,
+    "ess_tail": 1045487.9232283441,
+    "ess_raw": 1058985.430183994,
+    "iat": 0.990170374504411,
+    "tau_netket": -0.004914812747794484,
+    "sigma": 8.605874232922621e-05,
+    "sigma_iat": 8.527238264069432e-05,
+    "sigma_blocking": 8.605874232922621e-05,
+    "sigma_chain_means": 8.600463743336794e-05,
+    "sigma_ratio_max_min": 1.0092217393742275,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.2506231143165569,
+    "halves_z": -0.22788818224606752,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 5.156553696950693,
+    "alpha_sqrt_n": 5.1993864052058685,
+    "alpha_0p1pct": 5.156553696950693,
+    "trim_1e-4_shift_iid_sigma": -1.6665946237656009,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 2.2904928748709823
+  },
+  "n_chains": 4096,
+  "n_steps": 256,
+  "n_samples": 1048576,
+  "imag_max": 0.0,
+  "wall_s": 731.8116163350023,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "redacted",
+  "seed": 1,
+  "n_burn": 4000,
+  "record": {
+    "energy_total": -5.48658895493,
+    "sigma_total": 0.000144709,
+    "energy_per_site": -0.5486588954930001,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "J. Hermann, Z. Sch\u00e4tzle and F. No\u00e9, Deep-neural-network solution of the electronic Schr\u00f6dinger equation, Nat. Chem. 12, 891\u2013897 (2020), arXiv:1909.08423, doi:10.1038/s41557-020-0544-y"
+  },
+  "margin_per_site": 0.0002169386295636677,
+  "z_vs_record": 12.885012928702642,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -0.5492600000000001,
+    "bound_type": "extrapolated",
+    "method": "MRCI+Q"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.548748,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5487420000000001,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5485990000000001,
+      "bound_type": "extrapolated",
+      "method": "SBDMRG"
+    },
+    {
+      "energy_per_site": -0.5484600000000001,
+      "bound_type": "extrapolated",
+      "method": "RCCSD"
+    },
+    {
+      "energy_per_site": -0.5484600000000001,
+      "bound_type": "extrapolated",
+      "method": "UCCSD"
+    },
+    {
+      "energy_per_site": -0.52284533,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    },
+    {
+      "energy_per_site": -0.522845,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "2cd89e3183f09a9b",
+  "physics_gates": [
+    {
+      "name": "coulomb",
+      "value": 1.3355579793179391e-15,
+      "pass": true,
+      "detail": "potential on 16 samples and the nuclear repulsion 13.778344671202 vs pyscf point charges (gto.mole.energy_nuc)"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 2.7100057364393138e-05,
+      "pass": true,
+      "mean_gap": 3.1726208860050065e-07,
+      "mean_limit": 1.568917104573107e-05,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.71e-05); mean 7.08329713 vs 7.08329681, gap 3.17e-07 (limit 1.57e-05: 0.1 of the error bar 8.61e-05)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.7563004341588085,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 7.02768652 vs mean 1/2 |grad log psi|^2 7.07411449 (difference -4.64e-02 +- 6.14e-02)"
+    },
+    {
+      "name": "continuity",
+      "value": 1.6478485242998886e-11,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 0.9738405265154376,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 11.785328491696804,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 4096 chains; largest B 11.8 (electron 9 to 3 x 0.5)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 1.3322676295501878e-14,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (16 pairs)"
+    },
+    {
+      "name": "decay",
+      "value": 11.776999776458261,
+      "pass": true,
+      "detail": "log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.18582117419606298,
+  "local_energy": "verifier Coulomb pair sums + kinetic by revrev (reverse-over-reverse Hessian trace)",
+  "variant": "first",
+  "moves": "all",
+  "budget_samples": 1048576,
+  "qualified": true,
+  "__METRIC__": -0.5488758341225637,
+  "scorer": "qrec_verify.molecule v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "jax:model.py:build",
+  "state_framework": "jax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "Hchain/chain_10_O_R1.4_none",
+  "state": "state.npz",
+  "sampler": "one-electron Gaussian Metropolis, 4096 chains, 50 moves per sample, step tuned to acceptance 0.5 in the first 80 % of 40000 burn-in moves",
+  "energy_total": -5.48882744227768,
+  "sigma_total": 0.00011678108503808822,
+  "energy_per_site": -0.548882744227768,
+  "sigma_per_site": 1.1678108503808822e-05,
+  "variance_total": 0.008945854165911394,
+  "v_score": null,
+  "einf": null,
+  "dof": 10,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 4096"
+    },
+    {
+      "name": "rhat",
+      "status": "warn",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0123"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 795136, tail 731637, IAT 1.53"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+    },
+    {
+      "name": "thermalisation",
+      "status": "warn",
+      "detail": "Geweke z +1.67, halves z +0.08, MSER cut 21.6% (z +0.46)"
+    },
+    {
+      "name": "tails",
+      "status": "pass",
+      "detail": "Hill tail index 5.07 (sqrt-n 5.13, 0.1% 5.07)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +1.00, weight 0.00181"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0014464952695488,
+    "e_rhat_bulk": 1.0014464952695488,
+    "e_rhat_folded": 1.0011438848921903,
+    "logabs_rhat": 1.0123478964940127,
+    "logabs_rhat_bulk": 1.0123478964940127,
+    "logabs_rhat_folded": 1.003913757621343,
+    "ess_bulk": 795135.7585129406,
+    "ess_tail": 731636.7365242598,
+    "ess_raw": 683428.9721932086,
+    "iat": 1.5342867257075583,
+    "tau_netket": 0.26714336285377915,
+    "sigma": 0.00011678108503808822,
+    "sigma_iat": 0.00011441006022778859,
+    "sigma_blocking": 0.00011657915636461643,
+    "sigma_chain_means": 0.00011678108503808822,
+    "sigma_ratio_max_min": 1.0207239189069472,
+    "blocking_out_of_levels": false,
+    "geweke_z": 1.6718027995443387,
+    "halves_z": 0.08369643930285324,
+    "mser_cut_fraction": 0.21568627450980393,
+    "mser_cut_steps": 55,
+    "mser_cut_z": 0.45860769492234144,
+    "alpha": 5.066774791262375,
+    "alpha_sqrt_n": 5.130766677762471,
+    "alpha_0p1pct": 5.066774791262375,
+    "trim_1e-4_shift_iid_sigma": -1.8486742280010546,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.000244140625,
+    "high_chain_delta_logabs": 1.0023668885030155,
+    "mode_weight": 0.001812528604234572,
+    "logabs_chain_median_spread": 2.3825801988011373
+  },
+  "n_chains": 4096,
+  "n_steps": 256,
+  "n_samples": 1048576,
+  "imag_max": 0.0,
+  "wall_s": 220.30490637700132,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "redacted",
+  "seed": 2,
+  "n_burn": 40000,
+  "record": {
+    "energy_total": -5.48658895493,
+    "sigma_total": 0.000144709,
+    "energy_per_site": -0.5486588954930001,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "J. Hermann, Z. Sch\u00e4tzle and F. No\u00e9, Deep-neural-network solution of the electronic Schr\u00f6dinger equation, Nat. Chem. 12, 891\u2013897 (2020), arXiv:1909.08423, doi:10.1038/s41557-020-0544-y"
+  },
+  "margin_per_site": 0.00022384873476797296,
+  "z_vs_record": 12.03792035018556,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -0.5492600000000001,
+    "bound_type": "extrapolated",
+    "method": "MRCI+Q"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.548748,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5487420000000001,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5485990000000001,
+      "bound_type": "extrapolated",
+      "method": "SBDMRG"
+    },
+    {
+      "energy_per_site": -0.5484600000000001,
+      "bound_type": "extrapolated",
+      "method": "RCCSD"
+    },
+    {
+      "energy_per_site": -0.5484600000000001,
+      "bound_type": "extrapolated",
+      "method": "UCCSD"
+    },
+    {
+      "energy_per_site": -0.52284533,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    },
+    {
+      "energy_per_site": -0.522845,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "2cd89e3183f09a9b",
+  "physics_gates": [
+    {
+      "name": "coulomb",
+      "value": 1.0077395431780265e-15,
+      "pass": true,
+      "detail": "potential on 16 samples and the nuclear repulsion 13.778344671202 vs pyscf point charges (gto.mole.energy_nuc)"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 1.85589690193666e-05,
+      "pass": true,
+      "mean_gap": 1.633864332717394e-07,
+      "mean_limit": 1.917244972352452e-05,
+      "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 1.86e-05); mean 7.49434106 vs 7.49434122, gap 1.63e-07 (limit 1.92e-05: 0.1 of the error bar 1.17e-04)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 1.2337446251910993,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 7.02439364 vs mean 1/2 |grad log psi|^2 7.07120569 (difference -4.68e-02 +- 3.79e-02)"
+    },
+    {
+      "name": "continuity",
+      "value": 1.381217362705911e-11,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 0.8157497248862697,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 13.477833859710776,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 4096 chains; largest B 13.5 (all electrons x 0.7)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 1.9539925233402755e-14,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (16 pairs)"
+    },
+    {
+      "name": "decay",
+      "value": 11.812733775695328,
+      "pass": true,
+      "detail": "log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.6625838424793971,
+  "local_energy": "verifier Coulomb pair sums + kinetic by fdpsi (finite differences of psi)",
+  "variant": "second",
+  "moves": "one",
+  "budget_samples": 1048576,
+  "qualified": true,
+  "__METRIC__": -0.548882744227768,
+  "scorer": "qrec_verify.molecule v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "jax:model.py:build",
+  "state_framework": "jax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== op_verify.py logpsi-check ===
+{
+  "n": 32,
+  "max_abs_dlog_abs": 8.881784197001252e-15,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "jax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
