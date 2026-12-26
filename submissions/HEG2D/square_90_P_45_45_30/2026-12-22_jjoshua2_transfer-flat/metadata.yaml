@@ -1,0 +1,27 @@
+system: "refitted size-transfer Slater-Jastrow-backflow + bounded three-electron term (Muse)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_90_P_45_45_30"
+energy_per_site: -0.03190500
+sigma_per_site: 0.00000074
+sigma_method: "chains"
+samples: 15360
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/313fd49d77ee84fc714a419462157ac9b1ed1367/research/heg2d-ladder/claude-refits/refit-90b30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/313fd49d77ee84fc714a419462157ac9b1ed1367/research/heg2d-ladder/claude-refits/refit-90b30/params.npz"
+  checkpoint_sha256: "c566ab6c5a152a07fcb9aa22d7bfa5e27914c0b5be48405eeb75a2b3bef405ee"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 3.0
+  notes: "Refit prepared by Muse Spark at the account owner's direction (X-refit-90b30). Own sampling of the refitted state, two fresh runs of 7680 samples: -31905.96 +- 1.01 and -31903.85 +- 1.10 uHa/e, combined -31905.0 +- 0.74. Packaged state direct with same sampler -31859.25 +- 1.41; gain 45.7 +- 1.6. Split R-hat <= 1.002, stuck 0, compression 20 maps 0 failing, droplet test 0 above ordinary range. No full verifier run and no local verifier light score (shared CPU host), disclosed. See README.md."
+paper: null
+date: "2026-12-22"
