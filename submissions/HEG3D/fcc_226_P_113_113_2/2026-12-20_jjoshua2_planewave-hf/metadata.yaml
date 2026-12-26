@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow (36-param patunz form)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "HEG3D/fcc_226_P_113_113_2"
+energy_per_site: 0.00189417
+sigma_per_site: 0.00019559
+sigma_method: "chains"
+samples: 4800
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/c5a1d4481b05419de2a95306ce403e391d2c59b9/research/heg3d-fcc226b2/submission-fcc226b2"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/c5a1d4481b05419de2a95306ce403e391d2c59b9/research/heg3d-fcc226b2/submission-fcc226b2/params.npz"
+  checkpoint_sha256: "3b93331536db3093d8b8cffcfc59d3e4cb69af9acd400db7787c5638e4a74d49"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 4.0
+  notes: "In-place upgrade target PR #128 HF first state 0.04173225 Ha/e; improvement 39838.1 uHa/e. Pooled fresh direct MCMC seeds 888+999, 48 chains. Compression pass, parity ~1e-13. Local verifier light score not completed (disclosed). Locked band falsified high side, disclosed."
+paper: null
+date: "2026-12-20"  # folder date; SJB in-place upgrade 2026-12-21
