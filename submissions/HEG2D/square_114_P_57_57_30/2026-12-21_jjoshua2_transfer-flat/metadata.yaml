@@ -1,0 +1,27 @@
+system: "SJB + three radial fields + Gaussian crowding + single R backflow (rs30)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_114_P_57_57_30"
+energy_per_site: -0.03189381
+sigma_per_site: 4.3e-07
+sigma_method: "chains"
+samples: 20480
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/fe1a073768bf9b49bc0ddafd60ac0bb37710e8ab/packages/heg2d-114-rs30-crowding-r"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/fe1a073768bf9b49bc0ddafd60ac0bb37710e8ab/packages/heg2d-114-rs30-crowding-r/checkpoint.npz"
+  checkpoint_sha256: "33a26b5e2973650e1c41486118fb7b71e8261d9e6ffb68b7df0642cc0231d081"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "In-place R-backflow upgrade (O-01). Anchored estimate: parent direct -31893.57 +- 0.42 uHa/e minus fresh symmetric-bridge paired gain 0.239 +- 0.093 uHa/e (2 guide-weighted banks per state, 16 chains x 640 saves each, burn 2400, thin 6). Direct pooled R -31895.36 +- 1.10 and parent -31894.04 +- 0.77 in the same runs (slow modes, both low). No complete verifier measurement: see README.md."
+paper: null
+date: "2026-12-21"
