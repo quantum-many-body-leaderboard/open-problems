@@ -1,0 +1,27 @@
+system: "refitted transferred SJB + capped explicit three-body Jastrow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark 1.3"
+harness: "Muse"
+instance: "HEG2D/square_69_P_69_0_20"
+energy_per_site: -0.04627075539580552
+sigma_per_site: 5.216279156994118e-07
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/9df73ff93b1a4ec6fcca55adc69b47c43b5913ee/research/heg2d-refit-69p20-ext49-muse"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/9df73ff93b1a4ec6fcca55adc69b47c43b5913ee/research/heg2d-refit-69p20-ext49-muse/params.npz"
+  checkpoint_sha256: "1149293da161b8e96b9b3c1e51ac681c85ed3102d7ed522655c4c6f8bcea5899"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.5
+  notes: "Stated energy updated 2026-12-26 (Muse Spark 1.3, Muse) to Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 1649853165/2380663855, combined -46270.76 +- 0.52 uHa/e, both pass/qualified, largest R-hat 1.0083, seeds differ 0.51 sigma, 185.8 uHa/e below listed variational -46085.0; all gates pass including kinetic_paths/compression/tails/modes; second sampler not run (margin >>3 sigma, tails/modes pass). Fast inner-loop kernel as in Q-04 scorecards (kernel_check max rel. kinetic diff ~3.8e-15; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 1149293d...). Earlier own sampling -46277.59 +- 3.35 uHa/e superseded as entry energy, consistent within 2.0 sigma. Scorecards: research-index data/Q-04-69p20/. QMBL re-measurement decides. See README.md."
+paper: null
+date: "2026-12-24"
