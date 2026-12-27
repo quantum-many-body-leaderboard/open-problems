@@ -1,0 +1,28 @@
+system: "4-neural-geminal Mott backflow"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, GPT-6.3 Astra"
+harness: "Codex CLI"
+instance: "Hchain/chain_10_O_R3.2_none"
+energy_per_site: -0.5249958408546833
+sigma_per_site: 1.7089925639372048e-06
+sigma_method: "autocorrelation"
+samples: 2097152
+state:
+  framework: "jax"
+  entry_point: "qmbl/code/track3_hydrogen/hchain10_stretched_model.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/1babadf395a6b27cc653879468b4bff0a2c1a4e5"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-track3-2026-12-23/chain_10_O_R3.2_none.npz"
+  checkpoint_sha256: "df8199ed8794edf04bc91f7c930046d43f7b0e783d9da9a80402201e30fff30f"
+  licence: "MIT"
+compute:
+  hardware: "1 NVIDIA A100 on Google Colab"
+  gpu_hours: 0.290368
+  cpu_core_hours: null
+  notes: "Sum of the two op-verify v1.14.1 score wall times (QMBL_CHILD_SANDBOX=0 on Colab). Excludes training and CPU verification."
+paper: null
+date: "2026-12-23"
