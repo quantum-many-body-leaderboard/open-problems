@@ -1,0 +1,498 @@
+=== combined.json ===
+{
+  "instance_id": "HEG3D/sc_66_P_33_33_1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": 0.5709356027216814,
+      "sigma_per_site": 2.4052517885988477e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 1189.689671402004,
+      "state_hash": "0c868909b09db2d8",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": 0.5709826613890097,
+      "sigma_per_site": 2.625879697270392e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 347.41594761400484,
+      "state_hash": "0c868909b09db2d8",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 1.3215140090842887,
+  "energy_per_site": 0.5709570723739847,
+  "sigma_per_site": 1.7736483486384982e-05,
+  "energy_total": 37.683166776682995,
+  "sigma_total": 0.0011706079101014089,
+  "target": {
+    "energy_per_site": 0.5748,
+    "sigma_per_site": 0.00025,
+    "method": "VMC",
+    "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of backflow correlation in the three-dimensional electron gas: Quantum Monte Carlo study, Phys. Rev. B 58, 6800 (1998), arXiv:cond-mat/9803092, doi:10.1103/PhysRevB.58.6800"
+  },
+  "gap": -0.0066856778462338826,
+  "new_record": true,
+  "below_estimates": [
+    {
+      "energy_per_site": 0.572895,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.573045,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    }
+  ],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== score_1.json ===
+{
+  "instance_id": "HEG3D/sc_66_P_33_33_1",
+  "state": "/content/t2_opus_large_n/results/sc_66_P_33_33_1/state.msgpack",
+  "sampler": "all-electron Gaussian Metropolis, 128 chains, 66 moves per sample, step tuned to acceptance 0.5 in burn-in",
+  "energy_total": 37.68174977963098,
+  "sigma_total": 0.0015874661804752394,
+  "energy_per_site": 0.5709356027216814,
+  "sigma_per_site": 2.4052517885988477e-05,
+  "variance_total": 0.15205446670087464,
+  "v_score": null,
+  "einf": null,
+  "dof": 66,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0057"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 57768, tail 62986, IAT 1.09"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -1.58, halves z -1.54, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.36 (sqrt-n 2.53, 0.1% 2.36)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.000187349537209,
+    "e_rhat_bulk": 1.000187349537209,
+    "e_rhat_folded": 1.0001610112305241,
+    "logabs_rhat": 1.005696714038194,
+    "logabs_rhat_bulk": 1.005696714038194,
+    "logabs_rhat_folded": 1.001408220105983,
+    "ess_bulk": 57767.68752890718,
+    "ess_tail": 62986.15393382941,
+    "ess_raw": 60387.874860531345,
+    "iat": 1.085250973831394,
+    "tau_netket": 0.04262548691569701,
+    "sigma": 0.0015874661804752394,
+    "sigma_iat": 0.0015868092300110896,
+    "sigma_blocking": 0.0015874661804752394,
+    "sigma_chain_means": 0.001508725642719396,
+    "sigma_ratio_max_min": 1.0521900970768403,
+    "blocking_out_of_levels": false,
+    "geweke_z": -1.5808490828944952,
+    "halves_z": -1.5431638352850192,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.355590479737775,
+    "alpha_sqrt_n": 2.532380022402465,
+    "alpha_0p1pct": 2.355590479737775,
+    "trim_1e-4_shift_iid_sigma": -0.45580581659912,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 1.1702231578509554
+  },
+  "n_chains": 128,
+  "n_steps": 512,
+  "n_samples": 65536,
+  "imag_max": 0.0,
+  "wall_s": 1189.689671402004,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "971ee9e48962",
+  "seed": 1,
+  "n_burn": 2000,
+  "record": {
+    "energy_total": 37.9368,
+    "sigma_total": 0.0165,
+    "energy_per_site": 0.5748,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of backflow correlation in the three-dimensional electron gas: Quantum Monte Carlo study, Phys. Rev. B 58, 6800 (1998), arXiv:cond-mat/9803092, doi:10.1103/PhysRevB.58.6800"
+  },
+  "margin_per_site": 0.003864397278318507,
+  "z_vs_record": 15.38654132556995,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": 0.572895,
+    "bound_type": "projected",
+    "method": "FN-DMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": 0.572895,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.573045,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "0c868909b09db2d8",
+  "physics_gates": [
+    {
+      "name": "madelung",
+      "value": 0.0,
+      "pass": true,
+      "detail": "xi -0.435539308539374 (kappa 0.61402) vs hf.mjs formula -0.435539308539374"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 2.7194531536624225e-05,
+      "pass": true,
+      "mean_gap": 5.107543958615679e-05,
+      "mean_limit": 0.00023356813803749587,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.72e-05); mean 74.82157107 vs 74.82151999, gap 5.11e-05 (limit 2.34e-04: 0.1 of the error bar 1.59e-03)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.8429343851830837,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 74.77470447 vs mean 1/2 |grad log psi|^2 75.86242781 (difference -1.09e+00 +- 1.29e+00)"
+    },
+    {
+      "name": "continuity",
+      "value": 1.1185496973098452e-11,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.7426270773968138,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1.612 bohr, times 1.612 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 4.167611932509606,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.17 (electron 46 to 22 x 0.5)"
+    },
+    {
+      "name": "repeat",
+      "value": 3.3104485706949446e-16,
+      "pass": true,
+      "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 2.2737367544323206e-13,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (72 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 1.1368683772161603e-13,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.060861275808369954,
+  "local_energy": "verifier Ewald (kappa 0.61402) + kinetic by revrev (reverse-over-reverse Hessian trace)",
+  "variant": "first",
+  "moves": "all",
+  "budget_samples": 65536,
+  "qualified": true,
+  "__METRIC__": 0.5709356027216814,
+  "scorer": "qrec_verify.continuum v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "flax:/content/t2_opus_large_n/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "HEG3D/sc_66_P_33_33_1",
+  "state": "/content/t2_opus_large_n/results/sc_66_P_33_33_1/state.msgpack",
+  "sampler": "one-electron Gaussian Metropolis, 128 chains, 66 moves per sample, step tuned to acceptance 0.5 in burn-in",
+  "energy_total": 37.68485565167464,
+  "sigma_total": 0.0017330806001984588,
+  "energy_per_site": 0.5709826613890097,
+  "sigma_per_site": 2.625879697270392e-05,
+  "variance_total": 0.14999397112385612,
+  "v_score": null,
+  "einf": null,
+  "dof": 66,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0054"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 51710, tail 61013, IAT 1.20"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.06"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +0.16, halves z +0.40, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.63 (sqrt-n 2.68, 0.1% 2.63)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0004851827086942,
+    "e_rhat_bulk": 1.0004851827086942,
+    "e_rhat_folded": 1.0000973236179371,
+    "logabs_rhat": 1.0054312490881965,
+    "logabs_rhat_bulk": 1.0054312490881965,
+    "logabs_rhat_folded": 1.0013180775355028,
+    "ess_bulk": 51710.04481399933,
+    "ess_tail": 61013.28934691284,
+    "ess_raw": 54754.489123328996,
+    "iat": 1.1969064281174595,
+    "tau_netket": 0.09845321405872975,
+    "sigma": 0.0017330806001984588,
+    "sigma_iat": 0.0016551106608616833,
+    "sigma_blocking": 0.0016347074388374406,
+    "sigma_chain_means": 0.0017330806001984588,
+    "sigma_ratio_max_min": 1.060177839180189,
+    "blocking_out_of_levels": false,
+    "geweke_z": 0.1607960707521003,
+    "halves_z": 0.40422499716969923,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.628146446139432,
+    "alpha_sqrt_n": 2.679012384237985,
+    "alpha_0p1pct": 2.628146446139432,
+    "trim_1e-4_shift_iid_sigma": 0.4549802212840102,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.9882898233192918
+  },
+  "n_chains": 128,
+  "n_steps": 512,
+  "n_samples": 65536,
+  "imag_max": 0.0,
+  "wall_s": 347.41594761400484,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "971ee9e48962",
+  "seed": 2,
+  "n_burn": 132000,
+  "record": {
+    "energy_total": 37.9368,
+    "sigma_total": 0.0165,
+    "energy_per_site": 0.5748,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of backflow correlation in the three-dimensional electron gas: Quantum Monte Carlo study, Phys. Rev. B 58, 6800 (1998), arXiv:cond-mat/9803092, doi:10.1103/PhysRevB.58.6800"
+  },
+  "margin_per_site": 0.003817338610990297,
+  "z_vs_record": 15.185816289185325,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": 0.572895,
+    "bound_type": "projected",
+    "method": "FN-DMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": 0.572895,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.573045,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "0c868909b09db2d8",
+  "physics_gates": [
+    {
+      "name": "madelung",
+      "value": 0.0,
+      "pass": true,
+      "detail": "xi -0.435539308539374 (kappa 0.61402) vs hf.mjs formula -0.435539308539374"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 2.87956997684937e-05,
+      "pass": true,
+      "mean_gap": 1.1747122115934872e-05,
+      "mean_limit": 0.000248181878772029,
+      "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 2.88e-05); mean 74.87383050 vs 74.87381875, gap 1.17e-05 (limit 2.48e-04: 0.1 of the error bar 1.73e-03)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.4430086325060224,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 74.82277543 vs mean 1/2 |grad log psi|^2 74.38018311 (difference +4.43e-01 +- 9.99e-01)"
+    },
+    {
+      "name": "continuity",
+      "value": 1.182640096963894e-11,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.8507037483560376,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1.612 bohr, times 1.612 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 4.294040293743654,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.29 (electron 19 to 33 x 0.5)"
+    },
+    {
+      "name": "repeat",
+      "value": 3.330850388660418e-16,
+      "pass": true,
+      "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 2.2737367544323206e-13,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (72 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 1.1368683772161603e-13,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.6610315432088429,
+  "local_energy": "verifier Ewald (kappa 0.61402) + kinetic by fdpsi (finite differences of psi)",
+  "variant": "second",
+  "moves": "one",
+  "budget_samples": 65536,
+  "qualified": true,
+  "__METRIC__": 0.5709826613890097,
+  "scorer": "qrec_verify.continuum v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "flax:/content/t2_opus_large_n/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== op_verify.py logpsi-check ===
+{
+  "n": 32,
+  "max_abs_dlog_abs": 2.5011104298755527e-12,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "flax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
