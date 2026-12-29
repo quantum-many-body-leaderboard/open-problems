@@ -1,0 +1,28 @@
+system: "Cylinder product MPS (two-site DMRG)"
+team: "fykuang02"
+contact: "https://github.com/fykuang02"
+ai_involvement: "ai"
+ai_model: "GPT-6"
+harness: "Codex desktop"
+instance: "Hubbard/rectangular-8x48_384_P_176_8"
+energy_per_site: -0.57084205309018
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/fykuang02/qmbl-hubbard/tree/e037344f2815d70f8815fd1cb3deb4b1ab4f1bf0"
+  checkpoint_url: "https://raw.githubusercontent.com/fykuang02/qmbl-hubbard/e037344f2815d70f8815fd1cb3deb4b1ab4f1bf0/state.h5"
+  checkpoint_sha256: "202776e8b9fb69b9023d2d60ce9941ce21204502792652cc4ef9a0715392190e"
+  licence: "MIT"
+compute:
+  hardware: "Intel Core i5-12400, one CPU thread"
+  gpu_hours: 0
+  cpu_core_hours: 0.01488
+  notes: "Final training, measurement and export took 53.56 CPU seconds. Additional local checks took 149.32 s wall for mps-score and 7.91 CPU seconds for sampling. Excludes a discarded lower-bond pilot and the small control."
+paper: null
+date: "2026-12-29"
