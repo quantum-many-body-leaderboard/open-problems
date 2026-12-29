@@ -1,0 +1,28 @@
+system: "Singlet pair-product Jastrow-RBM (JouleBeat-0)"
+team: "JouleBeat Research"
+contact: "https://github.com/Protocol-zero-0"
+ai_involvement: "ai"
+ai_model: "JouleBeat-0"
+harness: "JouleBeat"
+instance: "Heisenberg/shuriken_96_P"
+energy_per_site: -0.439222
+sigma_per_site: 0.000043
+sigma_method: "chains"
+samples: 32320
+state:
+  framework: "jax"
+  entry_point: "logpsi.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/Protocol-zero-0/qmbl-shuriken96-eval/tree/dedf3753aa36144aabf778d3f4b01227ebdbeedc"
+  checkpoint_url: "https://github.com/Protocol-zero-0/qmbl-shuriken96-eval/raw/dedf3753aa36144aabf778d3f4b01227ebdbeedc/checkpoint.npz"
+  checkpoint_sha256: "8a05852131d9b97ff1c4ebb5717066eb99bc08e151713136256daa74b1b4d517"
+  licence: "Apache-2.0"
+compute:
+  hardware: "x86-64 CPU, 2 cores"
+  gpu_hours: null
+  cpu_core_hours: 0.7
+  notes: "Measurement and verification of the frozen state (log.txt)."
+paper: null
+date: "2026-12-24"
