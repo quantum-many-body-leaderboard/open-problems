@@ -1,0 +1,486 @@
+=== combined.json ===
+{
+  "instance_id": "Hsheet/square_4_O_R2.4_none",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -0.5282150056442567,
+      "sigma_per_site": 1.0470278366929482e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 246.22679820800005,
+      "state_hash": "bb139965e313f956",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -0.5282058066215368,
+      "sigma_per_site": 1.0504167094423633e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 105.551999282,
+      "state_hash": "bb139965e313f956",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 0.6202483748299664,
+  "energy_per_site": -0.5282104209958576,
+  "sigma_per_site": 7.415557270746034e-06,
+  "energy_total": -2.1128416839834303,
+  "sigma_total": 2.9662229082984134e-05,
+  "target": {
+    "energy_per_site": -0.52763,
+    "sigma_per_site": 2.5e-06,
+    "method": "VMC",
+    "reference": "J. Kessler and T. D. K\u00fchne, Basis-free neural-network geminal and Jastrow factors for variational Monte Carlo, arXiv:2605.17083 (2026)"
+  },
+  "gap": -0.001100053059639394,
+  "new_record": true,
+  "below_estimates": [
+    {
+      "energy_per_site": -0.528125,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5279825,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    }
+  ],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== score_1.json ===
+{
+  "instance_id": "Hsheet/square_4_O_R2.4_none",
+  "state": "state.npz",
+  "sampler": "all-electron Gaussian Metropolis, 4096 chains, 50 moves per sample, step tuned to acceptance 0.5 in the first 80 % of 4000 burn-in moves",
+  "energy_total": -2.112860022577027,
+  "sigma_total": 4.188111346771793e-05,
+  "energy_per_site": -0.5282150056442567,
+  "sigma_per_site": 1.0470278366929482e-05,
+  "variance_total": 0.0017933801336708446,
+  "v_score": null,
+  "einf": null,
+  "dof": 4,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 4096"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0034"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 1060267, tail 1039273, IAT 0.99"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.81, halves z +0.36, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.91 (sqrt-n 2.94, 0.1% 2.91)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0002751889742463,
+    "e_rhat_bulk": 1.0001130855248832,
+    "e_rhat_folded": 1.0002751889742463,
+    "logabs_rhat": 1.0033779616230323,
+    "logabs_rhat_bulk": 1.0033779616230323,
+    "logabs_rhat_folded": 1.0010533686171388,
+    "ess_bulk": 1060266.5477311516,
+    "ess_tail": 1039273.0660882118,
+    "ess_raw": 1059789.5931216003,
+    "iat": 0.9894190382747854,
+    "tau_netket": -0.005290480862607305,
+    "sigma": 4.188111346771793e-05,
+    "sigma_iat": 4.1136406602098765e-05,
+    "sigma_blocking": 4.144510835582885e-05,
+    "sigma_chain_means": 4.188111346771793e-05,
+    "sigma_ratio_max_min": 1.0181033524104939,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.805612591659205,
+    "halves_z": 0.36309163412542694,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.909536061653113,
+    "alpha_sqrt_n": 2.9355598186355385,
+    "alpha_0p1pct": 2.909536061653113,
+    "trim_1e-4_shift_iid_sigma": -0.010447968401138293,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.9792889714147046
+  },
+  "n_chains": 4096,
+  "n_steps": 256,
+  "n_samples": 1048576,
+  "imag_max": 0.0,
+  "wall_s": 246.22679820800005,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "redacted",
+  "seed": 1,
+  "n_burn": 4000,
+  "record": {
+    "energy_total": -2.11052,
+    "sigma_total": 1e-05,
+    "energy_per_site": -0.52763,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "J. Kessler and T. D. K\u00fchne, Basis-free neural-network geminal and Jastrow factors for variational Monte Carlo, arXiv:2605.17083 (2026)"
+  },
+  "margin_per_site": 0.0005850056442566753,
+  "z_vs_record": 54.34529398603294,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -0.528125,
+    "bound_type": "projected",
+    "method": "LR-DMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.528125,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5279825,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "bb139965e313f956",
+  "physics_gates": [
+    {
+      "name": "coulomb",
+      "value": 6.154269711330351e-16,
+      "pass": true,
+      "detail": "potential on 16 samples and the nuclear repulsion 2.255922317655 vs pyscf point charges (gto.mole.energy_nuc)"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 5.995203741449018e-06,
+      "pass": true,
+      "mean_gap": 9.34503514571361e-08,
+      "mean_limit": 6.023866236018769e-06,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 6.00e-06); mean 1.83575498 vs 1.83575489, gap 9.35e-08 (limit 6.02e-06: 0.1 of the error bar 4.19e-05)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.8021301942796637,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 2.07052252 vs mean 1/2 |grad log psi|^2 2.07467189 (difference -4.15e-03 +- 5.17e-03)"
+    },
+    {
+      "name": "continuity",
+      "value": 6.056932733145004e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 0.7087885746938649,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 9.611613462055834,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 4096 chains; largest B 9.61 (electron 1 to 0 x 0.5)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 1.7763568394002505e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (10 pairs)"
+    },
+    {
+      "name": "decay",
+      "value": 15.595870269635185,
+      "pass": true,
+      "detail": "log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.3524339740346048,
+  "local_energy": "verifier Coulomb pair sums + kinetic by revrev (reverse-over-reverse Hessian trace)",
+  "variant": "first",
+  "moves": "all",
+  "budget_samples": 1048576,
+  "qualified": true,
+  "__METRIC__": -0.5282150056442567,
+  "scorer": "qrec_verify.molecule v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "jax:model.py:build",
+  "state_framework": "jax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "Hsheet/square_4_O_R2.4_none",
+  "state": "state.npz",
+  "sampler": "one-electron Gaussian Metropolis, 4096 chains, 50 moves per sample, step tuned to acceptance 0.5 in the first 80 % of 16000 burn-in moves",
+  "energy_total": -2.1128232264861473,
+  "sigma_total": 4.201666837769453e-05,
+  "energy_per_site": -0.5282058066215368,
+  "sigma_per_site": 1.0504167094423633e-05,
+  "variance_total": 0.0018492371972198007,
+  "v_score": null,
+  "einf": null,
+  "dof": 4,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 4096"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0030"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 1055295, tail 1033823, IAT 1.00"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.01"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.98, halves z -2.05, MSER cut 3.9% (z +0.43)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 3.00 (sqrt-n 3.00, 0.1% 3.01)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0003473604584143,
+    "e_rhat_bulk": 1.0001096156378406,
+    "e_rhat_folded": 1.0003473604584143,
+    "logabs_rhat": 1.0030227929607796,
+    "logabs_rhat_bulk": 1.0030227929607796,
+    "logabs_rhat_folded": 1.0008625337952513,
+    "ess_bulk": 1055295.3756209817,
+    "ess_tail": 1033822.9364482291,
+    "ess_raw": 1052764.6297743146,
+    "iat": 0.9960213046146769,
+    "tau_netket": -0.0019893476926615694,
+    "sigma": 4.201666837769453e-05,
+    "sigma_iat": 4.1911255195133524e-05,
+    "sigma_blocking": 4.201666837769453e-05,
+    "sigma_chain_means": 4.177009083057079e-05,
+    "sigma_ratio_max_min": 1.0059032083057688,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.9784419735480843,
+    "halves_z": -2.0458070970093485,
+    "mser_cut_fraction": 0.0392156862745098,
+    "mser_cut_steps": 10,
+    "mser_cut_z": 0.4310546992476322,
+    "alpha": 2.9994383347045694,
+    "alpha_sqrt_n": 2.9994383347045694,
+    "alpha_0p1pct": 3.0088611991788254,
+    "trim_1e-4_shift_iid_sigma": -0.3304863240503734,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.9937757308698592
+  },
+  "n_chains": 4096,
+  "n_steps": 256,
+  "n_samples": 1048576,
+  "imag_max": 0.0,
+  "wall_s": 105.551999282,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "redacted",
+  "seed": 2,
+  "n_burn": 16000,
+  "record": {
+    "energy_total": -2.11052,
+    "sigma_total": 1e-05,
+    "energy_per_site": -0.52763,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "J. Kessler and T. D. K\u00fchne, Basis-free neural-network geminal and Jastrow factors for variational Monte Carlo, arXiv:2605.17083 (2026)"
+  },
+  "margin_per_site": 0.0005758066215367785,
+  "z_vs_record": 53.32742466020533,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -0.528125,
+    "bound_type": "projected",
+    "method": "LR-DMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.528125,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    },
+    {
+      "energy_per_site": -0.5279825,
+      "bound_type": "projected",
+      "method": "LR-DMC"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "bb139965e313f956",
+  "physics_gates": [
+    {
+      "name": "coulomb",
+      "value": 4.4194419383563477e-16,
+      "pass": true,
+      "detail": "potential on 16 samples and the nuclear repulsion 2.255922317655 vs pyscf point charges (gto.mole.energy_nuc)"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 4.163597585815637e-06,
+      "pass": true,
+      "mean_gap": 4.740295223015778e-08,
+      "mean_limit": 6.452472096785585e-06,
+      "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 4.16e-06); mean 2.25080521 vs 2.25080526, gap 4.74e-08 (limit 6.45e-06: 0.1 of the error bar 4.20e-05)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 1.5684061524328177,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 2.07012845 vs mean 1/2 |grad log psi|^2 2.07881480 (difference -8.69e-03 +- 5.54e-03)"
+    },
+    {
+      "name": "continuity",
+      "value": 5.411227022023013e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 0.6330093411373988,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 10.97667395842174,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 4096 chains; largest B 11 (all electrons x 0.5)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 2.6645352591003757e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (10 pairs)"
+    },
+    {
+      "name": "decay",
+      "value": 16.80909698026447,
+      "pass": true,
+      "detail": "log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.7764674027220179,
+  "local_energy": "verifier Coulomb pair sums + kinetic by fdpsi (finite differences of psi)",
+  "variant": "second",
+  "moves": "one",
+  "budget_samples": 1048576,
+  "qualified": true,
+  "__METRIC__": -0.5282058066215368,
+  "scorer": "qrec_verify.molecule v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "jax:model.py:build",
+  "state_framework": "jax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== op_verify.py logpsi-check ===
+{
+  "n": 32,
+  "max_abs_dlog_abs": 1.7763568394002505e-15,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "jax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
