@@ -1,0 +1,578 @@
+=== combined.json ===
+{
+  "instance_id": "HEG3D/sc_14_P_7_7_1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": 0.5686837252441801,
+      "sigma_per_site": 3.254442454373538e-05,
+      "status": "pass",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 73.58671736699944,
+      "state_hash": "d4e8eb5ae62fe9af",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": 0.568674763971391,
+      "sigma_per_site": 3.9475275201522836e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 44.5056250939997,
+      "state_hash": "d4e8eb5ae62fe9af",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 0.17515864856185842,
+  "energy_per_site": 0.568680099086651,
+  "sigma_per_site": 2.5110979352193684e-05,
+  "energy_total": 7.961521387213113,
+  "sigma_total": 0.00035155371093071154,
+  "target": {
+    "energy_per_site": 0.5688507142857143,
+    "sigma_per_site": 1.4285714285714286e-06,
+    "method": "VMC",
+    "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888"
+  },
+  "gap": -0.00029992965602161094,
+  "new_record": true,
+  "below_estimates": [
+    {
+      "energy_per_site": 0.568975,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.56975,
+      "bound_type": "extrapolated",
+      "method": "CCD"
+    },
+    {
+      "energy_per_site": 0.56909,
+      "bound_type": "extrapolated",
+      "method": "DCD"
+    },
+    {
+      "energy_per_site": 0.5690054285714286,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.5697125714285715,
+      "bound_type": "extrapolated",
+      "method": "CCSD"
+    },
+    {
+      "energy_per_site": 0.5686911428571428,
+      "bound_type": "projected",
+      "method": "ph-AFQMC"
+    },
+    {
+      "energy_per_site": 0.569784,
+      "bound_type": "extrapolated",
+      "method": "CCSD"
+    },
+    {
+      "energy_per_site": 0.5698197142857143,
+      "bound_type": "extrapolated",
+      "method": "CCD"
+    }
+  ],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== score_1.json ===
+{
+  "instance_id": "HEG3D/sc_14_P_7_7_1",
+  "state": "/content/qmbl_track2_wave1/astra_3dfnet/state.msgpack",
+  "sampler": "all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+  "energy_total": 7.961572153418521,
+  "sigma_total": 0.0004556219436122953,
+  "energy_per_site": 0.5686837252441801,
+  "sigma_per_site": 3.254442454373538e-05,
+  "variance_total": 0.012323955665984265,
+  "v_score": null,
+  "einf": null,
+  "dof": 14,
+  "status": "pass",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0046"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 59607, tail 63400, IAT 1.08"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.01"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +0.81, halves z -0.37, MSER cut 3.9% (z +1.94)"
+    },
+    {
+      "name": "tails",
+      "status": "pass",
+      "detail": "Hill tail index 3.03 (sqrt-n 3.07, 0.1% 3.03)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 0.9980, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0003679129816652,
+    "e_rhat_bulk": 1.0000983944299562,
+    "e_rhat_folded": 1.0003679129816652,
+    "logabs_rhat": 1.0046158624433128,
+    "logabs_rhat_bulk": 1.0046158624433128,
+    "logabs_rhat_folded": 1.0012392889812025,
+    "ess_bulk": 59607.2513231128,
+    "ess_tail": 63399.692522395824,
+    "ess_raw": 60496.562225978305,
+    "iat": 1.083301225534063,
+    "tau_netket": 0.041650612767031525,
+    "sigma": 0.0004556219436122953,
+    "sigma_iat": 0.0004513461222703073,
+    "sigma_blocking": 0.00044997057385543957,
+    "sigma_chain_means": 0.0004556219436122953,
+    "sigma_ratio_max_min": 1.0125594207381912,
+    "blocking_out_of_levels": false,
+    "geweke_z": 0.813873036624321,
+    "halves_z": -0.37404767627338087,
+    "mser_cut_fraction": 0.0392156862745098,
+    "mser_cut_steps": 20,
+    "mser_cut_z": 1.9424777964063653,
+    "alpha": 3.025617054770613,
+    "alpha_sqrt_n": 3.0695098058022827,
+    "alpha_0p1pct": 3.025617054770613,
+    "trim_1e-4_shift_iid_sigma": 0.206966134475148,
+    "acceptance_mean": 0.9999542236328125,
+    "acceptance_chain_min": 0.998046875,
+    "acceptance_last_over_first": 0.99981689453125,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.47100436193399897
+  },
+  "n_chains": 128,
+  "n_steps": 512,
+  "n_samples": 65536,
+  "imag_max": 0.0,
+  "wall_s": 73.58671736699944,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "831a4e21c8bd",
+  "seed": 1,
+  "n_burn": 2000,
+  "record": {
+    "energy_total": 7.96391,
+    "sigma_total": 2e-05,
+    "energy_per_site": 0.5688507142857143,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888"
+  },
+  "margin_per_site": 0.00016698904153424264,
+  "z_vs_record": 5.126174253731422,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": 0.5684982857142857,
+    "bound_type": "extrapolated",
+    "method": "FCIQMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": 0.568975,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.5690054285714286,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.56909,
+      "bound_type": "extrapolated",
+      "method": "DCD"
+    },
+    {
+      "energy_per_site": 0.5697125714285715,
+      "bound_type": "extrapolated",
+      "method": "CCSD"
+    },
+    {
+      "energy_per_site": 0.56975,
+      "bound_type": "extrapolated",
+      "method": "CCD"
+    },
+    {
+      "energy_per_site": 0.569784,
+      "bound_type": "extrapolated",
+      "method": "CCSD"
+    },
+    {
+      "energy_per_site": 0.5698197142857143,
+      "bound_type": "extrapolated",
+      "method": "CCD"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "d4e8eb5ae62fe9af",
+  "physics_gates": [
+    {
+      "name": "madelung",
+      "value": 2.220446049250313e-16,
+      "pass": true,
+      "detail": "xi -0.730296676003796 (kappa 1.02957) vs hf.mjs formula -0.730296676003796"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 5.787052149400954e-07,
+      "pass": true,
+      "mean_gap": 1.2758869516460436e-07,
+      "mean_limit": 6.18614946589267e-05,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 5.79e-07); mean 16.29930017 vs 16.29930030, gap 1.28e-07 (limit 6.19e-05: 0.1 of the error bar 4.56e-04)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 1.262626104804068,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 16.12393265 vs mean 1/2 |grad log psi|^2 15.87408460 (difference +2.50e-01 +- 1.98e-01)"
+    },
+    {
+      "name": "continuity",
+      "value": 6.006972697036872e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.5835088648904958,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1.612 bohr, times 1.612 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 2.8207277116703477,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 2.82 (electron 4 to 13 x 0.5)"
+    },
+    {
+      "name": "repeat",
+      "value": 0.0,
+      "pass": true,
+      "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 6.217248937900877e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 3.552713678800501e-15,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.13885647055035782,
+  "local_energy": "verifier Ewald (kappa 1.02957) + kinetic by revrev (reverse-over-reverse Hessian trace)",
+  "variant": "first",
+  "moves": "all",
+  "budget_samples": 65536,
+  "qualified": true,
+  "__METRIC__": 0.5686837252441801,
+  "scorer": "qrec_verify.continuum v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "flax:/content/qmbl_track2_wave1/astra_3dfnet/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "HEG3D/sc_14_P_7_7_1",
+  "state": "/content/qmbl_track2_wave1/astra_3dfnet/state.msgpack",
+  "sampler": "one-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+  "energy_total": 7.961446695599475,
+  "sigma_total": 0.0005526538528213197,
+  "energy_per_site": 0.568674763971391,
+  "sigma_per_site": 3.9475275201522836e-05,
+  "variance_total": 0.013209213592859,
+  "v_score": null,
+  "einf": null,
+  "dof": 14,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0038"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 40161, tail 52898, IAT 1.52"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.57, halves z -1.25, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.76 (sqrt-n 3.02, 0.1% 2.76)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9999, chain min 0.9980, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0011064791186084,
+    "e_rhat_bulk": 1.0011064791186084,
+    "e_rhat_folded": 1.0004797815141395,
+    "logabs_rhat": 1.0037994430950752,
+    "logabs_rhat_bulk": 1.0037994430950752,
+    "logabs_rhat_folded": 1.0011036399313593,
+    "ess_bulk": 40160.65430986185,
+    "ess_tail": 52897.517974691575,
+    "ess_raw": 43248.4511416514,
+    "iat": 1.5153375038877188,
+    "tau_netket": 0.2576687519438594,
+    "sigma": 0.0005526538528213197,
+    "sigma_iat": 0.0005526538528213197,
+    "sigma_blocking": 0.0005456253888721512,
+    "sigma_chain_means": 0.0005394475914359142,
+    "sigma_ratio_max_min": 1.0244810832322984,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.5669630087354341,
+    "halves_z": -1.2505545057347116,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.755429413746242,
+    "alpha_sqrt_n": 3.0244388888417224,
+    "alpha_0p1pct": 2.755429413746242,
+    "trim_1e-4_shift_iid_sigma": 0.11370773989754254,
+    "acceptance_mean": 0.9998931884765625,
+    "acceptance_chain_min": 0.998046875,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.4253143447156642
+  },
+  "n_chains": 128,
+  "n_steps": 512,
+  "n_samples": 65536,
+  "imag_max": 0.0,
+  "wall_s": 44.5056250939997,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "831a4e21c8bd",
+  "seed": 2,
+  "n_burn": 28000,
+  "record": {
+    "energy_total": 7.96391,
+    "sigma_total": 2e-05,
+    "energy_per_site": 0.5688507142857143,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888"
+  },
+  "margin_per_site": 0.00017595031432320645,
+  "z_vs_record": 4.454312484138039,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": 0.5684982857142857,
+    "bound_type": "extrapolated",
+    "method": "FCIQMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": 0.568975,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.5690054285714286,
+      "bound_type": "projected",
+      "method": "FN-DMC"
+    },
+    {
+      "energy_per_site": 0.56909,
+      "bound_type": "extrapolated",
+      "method": "DCD"
+    },
+    {
+      "energy_per_site": 0.5697125714285715,
+      "bound_type": "extrapolated",
+      "method": "CCSD"
+    },
+    {
+      "energy_per_site": 0.56975,
+      "bound_type": "extrapolated",
+      "method": "CCD"
+    },
+    {
+      "energy_per_site": 0.569784,
+      "bound_type": "extrapolated",
+      "method": "CCSD"
+    },
+    {
+      "energy_per_site": 0.5698197142857143,
+      "bound_type": "extrapolated",
+      "method": "CCD"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "d4e8eb5ae62fe9af",
+  "physics_gates": [
+    {
+      "name": "madelung",
+      "value": 2.220446049250313e-16,
+      "pass": true,
+      "detail": "xi -0.730296676003796 (kappa 1.02957) vs hf.mjs formula -0.730296676003796"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 6.079572093781226e-07,
+      "pass": true,
+      "mean_gap": 1.8631173759331432e-07,
+      "mean_limit": 7.134013848461004e-05,
+      "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 6.08e-07); mean 16.07475302 vs 16.07475320, gap 1.86e-07 (limit 7.13e-05: 0.1 of the error bar 5.53e-04)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.5796319562989154,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 16.11157990 vs mean 1/2 |grad log psi|^2 15.97308841 (difference +1.38e-01 +- 2.39e-01)"
+    },
+    {
+      "name": "continuity",
+      "value": 6.787181927592201e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.7848332854895137,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1.612 bohr, times 1.612 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 4.4981814434036576,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.5 (electron 12 to 2 x 0.5)"
+    },
+    {
+      "name": "repeat",
+      "value": 1.244431852271511e-16,
+      "pass": true,
+      "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 5.329070518200751e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 2.6645352591003757e-15,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.7021368056059729,
+  "local_energy": "verifier Ewald (kappa 1.02957) + kinetic by fdpsi (finite differences of psi)",
+  "variant": "second",
+  "moves": "one",
+  "budget_samples": 65536,
+  "qualified": true,
+  "__METRIC__": 0.568674763971391,
+  "scorer": "qrec_verify.continuum v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "flax:/content/qmbl_track2_wave1/astra_3dfnet/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== op_verify.py logpsi-check ===
+{
+  "n": 32,
+  "max_abs_dlog_abs": 1.3855583347321954e-13,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "flax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
