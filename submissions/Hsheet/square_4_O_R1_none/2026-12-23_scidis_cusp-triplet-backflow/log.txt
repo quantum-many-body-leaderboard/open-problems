@@ -1,0 +1,486 @@
+=== combined.json ===
+{
+  "instance_id": "Hsheet/square_4_O_R1_none",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -0.35970367621250354,
+      "sigma_per_site": 2.1132752669011884e-06,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 1984.2098655739992,
+      "state_hash": "11599c3cc0f6381d",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -0.35971090298318875,
+      "sigma_per_site": 2.122158930456189e-06,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 262.3728571619977,
+      "state_hash": "11599c3cc0f6381d",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 2.413016979588912,
+  "energy_per_site": -0.35970727444003375,
+  "sigma_per_site": 1.4974422394160413e-06,
+  "energy_total": -1.438829097760135,
+  "sigma_total": 5.989768957664165e-06,
+  "target": {
+    "energy_per_site": -0.35970125,
+    "sigma_per_site": 1e-06,
+    "method": "VMC",
+    "reference": "J. Lin, G. Goldshlager & L. Lin, Explicitly antisymmetrized neural network layers for variational Monte Carlo simulation, J. Comput. Phys. 474, 111765 (2023), arXiv:2112.03491, doi:10.1016/j.jcp.2022.111765"
+  },
+  "gap": -1.674845454048479e-05,
+  "new_record": true,
+  "below_estimates": [
+    {
+      "energy_per_site": -0.321575,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    },
+    {
+      "energy_per_site": -0.33395,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    }
+  ],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== score_1.json ===
+{
+  "instance_id": "Hsheet/square_4_O_R1_none",
+  "state": "state.npz",
+  "sampler": "all-electron Gaussian Metropolis, 4096 chains, 50 moves per sample, step tuned to acceptance 0.5 in the first 80 % of 4000 burn-in moves",
+  "energy_total": -1.4388147048500142,
+  "sigma_total": 8.453101067604754e-06,
+  "energy_per_site": -0.35970367621250354,
+  "sigma_per_site": 2.1132752669011884e-06,
+  "variance_total": 7.214402360522658e-05,
+  "v_score": null,
+  "einf": null,
+  "dof": 4,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 4096"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0072"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 1060624, tail 1045841, IAT 0.99"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +0.35, halves z +1.43, MSER cut 3.9% (z +0.29)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.51 (sqrt-n 2.51, 0.1% 2.52)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0001691569027706,
+    "e_rhat_bulk": 1.0000672394765615,
+    "e_rhat_folded": 1.0001691569027706,
+    "logabs_rhat": 1.0072057635289193,
+    "logabs_rhat_bulk": 1.0072057635289193,
+    "logabs_rhat_folded": 1.0021859518626106,
+    "ess_bulk": 1060623.5776791067,
+    "ess_tail": 1045840.5768916266,
+    "ess_raw": 1059099.8804631154,
+    "iat": 0.9900633730045239,
+    "tau_netket": -0.004968313497738075,
+    "sigma": 8.453101067604754e-06,
+    "sigma_iat": 8.253377705754015e-06,
+    "sigma_blocking": 8.437604972450959e-06,
+    "sigma_chain_means": 8.453101067604754e-06,
+    "sigma_ratio_max_min": 1.0241989848242978,
+    "blocking_out_of_levels": false,
+    "geweke_z": 0.35416289161614845,
+    "halves_z": 1.4268967990703618,
+    "mser_cut_fraction": 0.0392156862745098,
+    "mser_cut_steps": 10,
+    "mser_cut_z": 0.29098186739848697,
+    "alpha": 2.513065676825663,
+    "alpha_sqrt_n": 2.513065676825663,
+    "alpha_0p1pct": 2.516203833833288,
+    "trim_1e-4_shift_iid_sigma": -0.13359907263166,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 1.1776395239042836
+  },
+  "n_chains": 4096,
+  "n_steps": 256,
+  "n_samples": 1048576,
+  "imag_max": 0.0,
+  "wall_s": 1984.2098655739992,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "redacted",
+  "seed": 1,
+  "n_burn": 4000,
+  "record": {
+    "energy_total": -1.438805,
+    "sigma_total": 4e-06,
+    "energy_per_site": -0.35970125,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "J. Lin, G. Goldshlager & L. Lin, Explicitly antisymmetrized neural network layers for variational Monte Carlo simulation, J. Comput. Phys. 474, 111765 (2023), arXiv:2112.03491, doi:10.1016/j.jcp.2022.111765"
+  },
+  "margin_per_site": 2.426212503570113e-06,
+  "z_vs_record": 1.0377594821243268,
+  "beats_qmbl_bar": false,
+  "beats_project_bar": false,
+  "qmbl_record": {
+    "energy_per_site": -0.35975,
+    "bound_type": "extrapolated",
+    "method": "FCI"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.33395,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    },
+    {
+      "energy_per_site": -0.321575,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "11599c3cc0f6381d",
+  "physics_gates": [
+    {
+      "name": "coulomb",
+      "value": 1.207262840279494e-15,
+      "pass": true,
+      "detail": "potential on 16 samples and the nuclear repulsion 5.414213562373 vs pyscf point charges (gto.mole.energy_nuc)"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 5.228542194832759e-06,
+      "pass": true,
+      "mean_gap": 1.7344525371498776e-07,
+      "mean_limit": 5.105595827187682e-06,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 5.23e-06); mean 4.26028589 vs 4.26028572, gap 1.73e-07 (limit 5.11e-06: 0.1 of the error bar 8.45e-06)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 1.8852323517227212,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 3.59354230 vs mean 1/2 |grad log psi|^2 3.57491551 (difference +1.86e-02 +- 9.88e-03)"
+    },
+    {
+      "name": "continuity",
+      "value": 6.129541318955489e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 0.9087417516091962,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 10.12823033450682,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 4096 chains; largest B 10.1 (electron 2 to 1 x 0.1)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 3.552713678800501e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (10 pairs)"
+    },
+    {
+      "name": "decay",
+      "value": 14.897238493153226,
+      "pass": true,
+      "detail": "log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.27380772396046116,
+  "local_energy": "verifier Coulomb pair sums + kinetic by revrev (reverse-over-reverse Hessian trace)",
+  "variant": "first",
+  "moves": "all",
+  "budget_samples": 1048576,
+  "qualified": true,
+  "__METRIC__": -0.35970367621250354,
+  "scorer": "qrec_verify.molecule v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "jax:model.py:build",
+  "state_framework": "jax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "Hsheet/square_4_O_R1_none",
+  "state": "state.npz",
+  "sampler": "one-electron Gaussian Metropolis, 4096 chains, 50 moves per sample, step tuned to acceptance 0.5 in the first 80 % of 16000 burn-in moves",
+  "energy_total": -1.438843611932755,
+  "sigma_total": 8.488635721824757e-06,
+  "energy_per_site": -0.35971090298318875,
+  "sigma_per_site": 2.122158930456189e-06,
+  "variance_total": 7.198555139755459e-05,
+  "v_score": null,
+  "einf": null,
+  "dof": 4,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 4096"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0050"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 1063391, tail 1045234, IAT 0.99"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.50, halves z +0.91, MSER cut 2.0% (z -1.32)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.60 (sqrt-n 2.60, 0.1% 2.61)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0002822277941845,
+    "e_rhat_bulk": 1.0000434405059546,
+    "e_rhat_folded": 1.0002822277941845,
+    "logabs_rhat": 1.0049680298733443,
+    "logabs_rhat_bulk": 1.0049680298733443,
+    "logabs_rhat_folded": 1.0014746413263242,
+    "ess_bulk": 1063390.7182943088,
+    "ess_tail": 1045233.6506190945,
+    "ess_raw": 1059537.6039813664,
+    "iat": 0.9896543511620761,
+    "tau_netket": -0.005172824418961941,
+    "sigma": 8.488635721824757e-06,
+    "sigma_iat": 8.242604851962115e-06,
+    "sigma_blocking": 8.313031264780898e-06,
+    "sigma_chain_means": 8.488635721824757e-06,
+    "sigma_ratio_max_min": 1.0298486794261494,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.4972414201317949,
+    "halves_z": 0.9066128004415585,
+    "mser_cut_fraction": 0.0196078431372549,
+    "mser_cut_steps": 5,
+    "mser_cut_z": -1.3167580787798725,
+    "alpha": 2.6011925345755635,
+    "alpha_sqrt_n": 2.6011925345755635,
+    "alpha_0p1pct": 2.6080640247423,
+    "trim_1e-4_shift_iid_sigma": -0.8656097968392855,
+    "acceptance_mean": 1.0,
+    "acceptance_chain_min": 1.0,
+    "acceptance_last_over_first": 1.0,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 1.23420207838469
+  },
+  "n_chains": 4096,
+  "n_steps": 256,
+  "n_samples": 1048576,
+  "imag_max": 0.0,
+  "wall_s": 262.3728571619977,
+  "device": "cuda:0",
+  "netket": null,
+  "jax": "0.8.3",
+  "host": "redacted",
+  "seed": 2,
+  "n_burn": 16000,
+  "record": {
+    "energy_total": -1.438805,
+    "sigma_total": 4e-06,
+    "energy_per_site": -0.35970125,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "J. Lin, G. Goldshlager & L. Lin, Explicitly antisymmetrized neural network layers for variational Monte Carlo simulation, J. Comput. Phys. 474, 111765 (2023), arXiv:2112.03491, doi:10.1016/j.jcp.2022.111765"
+  },
+  "margin_per_site": 9.652983188779274e-06,
+  "z_vs_record": 4.114714956816215,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -0.35975,
+    "bound_type": "extrapolated",
+    "method": "FCI"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.33395,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    },
+    {
+      "energy_per_site": -0.321575,
+      "bound_type": "extrapolated",
+      "method": "HF"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "11599c3cc0f6381d",
+  "physics_gates": [
+    {
+      "name": "coulomb",
+      "value": 1.5292334529021922e-15,
+      "pass": true,
+      "detail": "potential on 16 samples and the nuclear repulsion 5.414213562373 vs pyscf point charges (gto.mole.energy_nuc)"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 8.059229596077617e-06,
+      "pass": true,
+      "mean_gap": 1.3865456649497787e-07,
+      "mean_limit": 4.511480567762012e-06,
+      "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 8.06e-06); mean 3.66261713 vs 3.66261700, gap 1.39e-07 (limit 4.51e-06: 0.1 of the error bar 8.49e-06)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 1.9268646200129118,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 3.59316807 vs mean 1/2 |grad log psi|^2 3.57599422 (difference +1.72e-02 +- 8.91e-03)"
+    },
+    {
+      "name": "continuity",
+      "value": 7.580269745233181e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.1232677148872683,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 11.480899352827455,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 4096 chains; largest B 11.5 (electron 3 to 1 x 0.5)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 1.7763568394002505e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (10 pairs)"
+    },
+    {
+      "name": "decay",
+      "value": 15.813560434452913,
+      "pass": true,
+      "detail": "log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)"
+    }
+  ],
+  "stop": "budget",
+  "step_bohr": 0.6185701629207365,
+  "local_energy": "verifier Coulomb pair sums + kinetic by fdpsi (finite differences of psi)",
+  "variant": "second",
+  "moves": "one",
+  "budget_samples": 1048576,
+  "qualified": true,
+  "__METRIC__": -0.35971090298318875,
+  "scorer": "qrec_verify.molecule v1.14.1",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "jax:model.py:build",
+  "state_framework": "jax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== op_verify.py logpsi-check ===
+{
+  "n": 32,
+  "max_abs_dlog_abs": 1.865174681370263e-14,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "jax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
