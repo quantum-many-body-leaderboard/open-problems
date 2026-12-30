@@ -1,0 +1,80 @@
+{
+ "entry": "submissions/Hchain/chain_22_O_R1.8_sto6g/2026-12-24_jjoshua2_dmrg-mps",
+ "instance_id": "Hchain/chain_22_O_R1.8_sto6g",
+ "system": "DMRG matrix product state (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude",
+ "harness": "Claude Code",
+ "energy_per_site": -0.541207146196,
+ "sigma_per_site": 5.325e-9,
+ "remeasured": {
+  "energy_per_site": -0.5412071478479871,
+  "sigma_per_site": 5.338087588841772e-9,
+  "agreement_sigmas": 0.219
+ },
+ "measured": "2026-12-30",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2728836556,
+   "energy_per_site": -0.541207141058613,
+   "sigma_per_site": 7.446739788338973e-9,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 2158.88916158909,
+   "state_hash": "709ab3388e845766",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2604790267,
+   "energy_per_site": -0.5412071550242992,
+   "sigma_per_site": 7.6560006777887e-9,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 2123.1917749578133,
+   "state_hash": "709ab3388e845766",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core x86 cloud machine, 16 GB, no GPU",
+  "gpu_hours": null,
+  "cpu_core_hours": 0.2,
+  "notes": "DMRG and parameter files only, without the verifier runs."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/98498f32d58b12f2031f5d364ffbf5c7ada34817/hchain22-mps",
+  "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/raw/98498f32d58b12f2031f5d364ffbf5c7ada34817/hchain22-mps/params/chain_22_O_R1.8_sto6g.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hchain_chain_22_O_R1.8_sto6g_2026-12-24_jjoshua2_dmrg-mps.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/89"
+ },
+ "second_measurement": {
+  "seed": 4160436082,
+  "energy_per_site": -0.5412071388286935,
+  "sigma_per_site": 8.258219984205827e-9,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 15091.075537675992,
+  "state_hash": "709ab3388e845766",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2026-12-30",
+  "paired_with_seed": 2728836556,
+  "agreement_sigmas": 0.201,
+  "claim_ready": true,
+  "problems": []
+ }
+}
