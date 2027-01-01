@@ -1,0 +1,46 @@
+[heg] HEG2D/square_26_P_13_13_30: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 32768 samples; cap 3.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.984 bohr, 834.6 s
+[score] E/electron -0.03196207 +- 1.4e-06 Ha, status warn, qualified True
+[stats] wall_s=6459.98 user_s=8338.60 sys_s=833.25 max_rss_kb=2453248
+
+== physics gates
+madelung: pass (1.73e-18)
+kinetic_estimators: pass (0.48 sigma)
+continuity: pass (1.64e-11, tol 1e-06)
+repeat: pass (0.0)
+antisymmetry: pass (5.68e-14)
+twist: pass (4.26e-14)
+
+== convergence
+max split R-hat 1.0395 (log|psi|; e_loc 1.0093); ESS bulk 9455, tail 16750, IAT 2.95; 32768 samples; variance_total 1.3909e-05
+
+== official logpsi-check
+{
+ "n": 16,
+ "max_abs_dlog_abs": 7.105427357601002e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+== independent pure-NumPy parity
+{
+ "n": 24,
+ "max_abs_dlog_abs": 2.2737367544323206e-13,
+ "sign_match": 24,
+ "pass": true
+}
+== compression audit (caudit.py)
+[   68.7s] scan: max B -43.1 best-c min B -60.32 at c 0.85 finite True cont 0.014059609502510284 min dist (rs) at .14 0.107
+[  209.1s] trap: spread m2 0.00174 logpsi 85.83 | compressed m2 [0.0012, 0.3315, 0.001, 0.0018, 0.0023, 0.0022, 0.0008, 0.0023] logpsi [85.7, -93.6, 85.5, 86.5, 86.3, 86.3, 85.9, 86.3]
+[  371.6s] E_loc/e spread [-0.03195, -0.03183, -0.03186, -0.03213, -0.03194, -0.03201, -0.032, -0.03199] mean -0.031964
+[  371.6s] E_loc/e compressed-start [-0.032, -0.0205, -0.0319, -0.0318, -0.0314, -0.0318, -0.0319, -0.032]
+[  371.6s] note: 1/8 compressed-start chains trapped
+
+== verifier-energy update 2026-12-26 (Muse)
+Q-04 two full official verifier v1.14.3 runs, 65536 samples each:
+seed 3619237592: -31961.27 +- 1.09 uHa/e, warn, qualified True, max R-hat 1.0199, tails warn (Hill 2.65), modes pass
+seed 2191765707: -31962.91 +- 0.99 uHa/e, warn, qualified True, max R-hat 1.0172, tails warn (Hill 2.51), modes pass
+combined: -31962.16 +- 0.73 uHa/e (-0.03196216484510905 +- 7.335945382716559e-07 Ha/e), 131072 samples, seeds differ 1.1 sigma, crowded starts clear, claim_ready true
+112.3 uHa/e below listed patunz -31849.88 uHa/e. Second sampler not run (disclosed). State/checkpoint unchanged, sha256 29726527a04e8f07b456d1e8dfb1a204cb14ee38234bca0bc97453549afb5a08 verified.
+Earlier 32768-sample v1.11 estimate -31962.07 +- 1.39 superseded as entry energy.
