@@ -1,0 +1,48 @@
+{
+ "E_uHa": -7679.396927312387,
+ "se_uHa_chain": 0.6864568410670042,
+ "se_uHa_block": 0.4238339585408087,
+ "samples": 1536,
+ "seeds": [
+  403,
+  404
+ ],
+ "rhat": 1.031667555588163,
+ "previous_weights_fresh": {
+  "E_uHa": -7676.517423901188,
+  "se_uHa_chain": 0.900157340062154,
+  "samples": 1536,
+  "seeds": [
+   401,
+   402
+  ]
+ },
+ "paired_common_random_number_gain_uHa": 2.8117474016035082,
+ "paired_gain_se_chain_uHa": 0.6840908434973852,
+ "paired_reweighted_gain_uHa": 3.3801507272395934,
+ "paired_reweighted_se_jackknife_uHa": 2.9154291458497483,
+ "margin_vs_listed_uHa": 8.106927312387,
+ "bar": -7671.29,
+ "bar_sigma": 0.08,
+ "dmc": -7697.4,
+ "compression": {
+  "worst_B": -0.03843021716334638,
+  "worst_map": "pair 0->2 x0.5",
+  "cap": 28.540909718033554,
+  "fails": [],
+  "pass": true
+ },
+ "crowded_tight_start": {
+  "E_uHa": -7675.895404663059,
+  "se_chain": 2.478991280813799,
+  "n": 160
+ },
+ "squeeze_start": {
+  "E_uHa": -7679.392625796894,
+  "se_chain": 1.7821496671524533,
+  "n": 160
+ },
+ "parity_jax_analytic": 4.547473508864641e-13,
+ "checkpoint_sha256": "3e1ae6e8e7ec0bd1e589f3a357785f922a56edfd8798b3475e2bc77b8fdf8150",
+ "note": "own sampling (Muse Spark 1.3 SR refit 2026-12-24); no full verifier run for refit weights, disclosed"
+}
